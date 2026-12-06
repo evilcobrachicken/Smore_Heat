@@ -7,16 +7,22 @@ var tween: Tween
 
 var current_line: int = 0
 var dialogue: Array[String] = [
-	"What a big forest! Hopefully there will be materials I can use here.",
+	"'What a big forest! Hopefully there will be materials I can use here.'",
 	"The trees sway gently in the wind. What will you do?\n\n[1] Go to the field\n[2] Explore further inside the forest\n[3] Return to campsite\n[4] Look around the area",
 	"What will you do?\n\n[1] Go to the field\n[2] Explore further inside the forest\n[3] Return to campsite",
 	"Where will you look around?\n\n[1] Look around the ground\n[2] Look around the trees",
 	"Where will you look around?\n\n[1] Look around the ground",
 	"Where will you look around?\n\n[1] Look around the trees",
-	"You look around and find some sticks lying on the ground",
+	"You look around and find some sticks lying on the ground.",
+	"Pick up the sticks?\n\n[1] Yes\n [2] No",
 	"You obtained some sticks!",
-	"You pick some leaves off of some trees.",
-	"You obtained some leaves!"
+	"You see some leaves hanging off some low branches.",
+	"Pick some leaves?\n\n[1] Yes\n [2] No",
+	"You pick a few leaves off of some of the trees.",
+	"You obtained some leaves!",
+	"'It's too dark to see anything up ahead... If only I had some source of light...'",
+	"You turn on the flashlight. A bright beam of light illuminates the path ahead.",
+	"There's a path leading deeper into the forest. You notice a cave nearby as well. Where will you go?\n\n[1] Go deeper into the forest\n[2] Go into the cave\n[3] Decide not to explore any further"
 ]
 
 func _ready() -> void:
@@ -49,7 +55,10 @@ func handle_options(option: int) -> void:
 				1:
 					pass
 				2:
-					pass #change scene
+					if Booleans.flashlight:
+						go_to_line(14)
+					else:
+						go_to_line(13)
 				3:
 					await FadeToBlack.fade_to_black(0.5)
 					get_tree().change_scene_to_file("res://Scenes/Campfire/campfire_scene.tscn")
@@ -65,13 +74,35 @@ func handle_options(option: int) -> void:
 			if option == 1:
 				go_to_line(6)
 			elif option == 2:
-				go_to_line(8)
+				go_to_line(9)
 		4:
 			if option == 1:
 				go_to_line(6)
 		5: 
 			if option == 1:
+				go_to_line(9)
+		7:
+			if option == 1:
 				go_to_line(8)
+			if option == 2:
+				go_to_line(1)
+		10:
+			if option == 1:
+				go_to_line(11)
+			if option == 2:
+				go_to_line(1)
+		15:
+			if option == 1:
+				await FadeToBlack.fade_to_black(0.5)
+				get_tree().change_scene_to_file("res://Scenes/DeepForest/deep_forest_scene.tscn")
+			if option == 2:
+				await FadeToBlack.fade_to_black(0.5)
+				# change scene
+			if option == 3:
+				if Booleans.stick and Booleans.leaves:
+					go_to_line(2)
+				else:
+					go_to_line(1)
 
 func go_to_line(line_index):
 	current_line = line_index
@@ -84,7 +115,7 @@ func show_current_line():
 		tween = create_tween()
 		var typing_duration = dialogue[current_line].length() * 0.03
 		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
-	if current_line in [1, 2, 3, 4, 5]:
+	if current_line in [1, 2, 3, 4, 5, 7, 10, 15]:
 		is_advance_dialogue_enabled = false
 		is_line_option_selection = true
 	else:
@@ -100,14 +131,19 @@ func advance_dialogue():
 				go_to_line(2)
 			else:
 				go_to_line(1)
-		7:
+		8:
 			Booleans.stick = true
 			if Booleans.stick and Booleans.leaves:
 				go_to_line(2)
 			else:
 				go_to_line(1)
-		9:
+		12:
 			Booleans.leaves = true
+			if Booleans.stick and Booleans.leaves:
+				go_to_line(2)
+			else:
+				go_to_line(1)
+		13:
 			if Booleans.stick and Booleans.leaves:
 				go_to_line(2)
 			else:

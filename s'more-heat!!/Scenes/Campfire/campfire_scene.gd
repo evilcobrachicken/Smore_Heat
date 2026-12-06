@@ -7,15 +7,15 @@ var tween: Tween
 
 var current_line: int = 0
 var dialogue: Array[String] = [
-	"What a nice night it is out here... It's the perfect weather to go camping!",
-	"Hanging out in nature, relaxing by the fire, looking up at the stars...",
-	"It's the best! But the my favorite part is...",
-	"Making s'mores!",
-	"...",
-	"I forgot the rest of my matches at home.",
-	"I guess I'll have to find materials to keep this fire going.",
-	"The bigger the fire, the better!",
-	"I'll look around the area and see if I can find anything.",
+	"'What a nice night it is out here... It's the perfect weather to go camping!'",
+	"'Hanging out in nature, relaxing by the fire, looking up at the stars...'",
+	"'It's the best! But the my favorite part is...'",
+	"'Making s'mores!'",
+	"'...'",
+	"'I forgot the rest of my matches at home.'",
+	"'I guess I'll have to find materials to keep this fire going.'",
+	"'The bigger the fire, the better!'",
+	"'I'll look around the area and see if I can find anything.'",
 	"Where will you go?\n\n[1] Go into the forest\n[2] Go into the field\n[3] Go to the beach"
 ]
 
