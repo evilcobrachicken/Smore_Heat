@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dxwcfav714lt1"]
 
-[ext_resource type="Script" uid="uid://ctl6r4vtftjjw" path="res://Campfire/campfire_scene.gd" id="1_j1grq"]
+[ext_resource type="Script" uid="uid://ctl6r4vtftjjw" path="res://Scenes/Campfire/campfire_scene.gd" id="1_lbyvu"]
+[ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_uolai"]
 
 [node name="Campfire Scene" type="Control" unique_id=1206589525]
 layout_mode = 3
@@ -9,7 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_j1grq")
+script = ExtResource("1_lbyvu")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=207037888]
 layout_mode = 1
@@ -23,6 +24,7 @@ grow_vertical = 0
 color = Color(0, 0, 0, 1)
 
 [node name="Label" type="Label" parent="." unique_id=1607783818]
+custom_minimum_size = Vector2(300, 0)
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -34,3 +36,6 @@ offset_right = -20.0
 offset_bottom = -20.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_uolai")
+theme_override_font_sizes/font_size = 30
+autowrap_mode = 3

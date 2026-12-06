@@ -10,7 +10,7 @@ var dialogue: Array[String] = [
 	"temporary line 1",
 	"temporary line 2",
 	"click [1] to advance",
-	"line test"
+	"Where will you go?\n\n[1] Go into the forest\n[2] Go into the field\n[3] Go to the beach"
 ]
 
 func _ready() -> void:
