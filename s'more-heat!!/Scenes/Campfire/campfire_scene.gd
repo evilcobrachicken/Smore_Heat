@@ -28,33 +28,40 @@ func _ready() -> void:
 	show_current_line()
 	await FadeToBlack.fade_to_next_scene(0.5)
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_float) -> void:
 	if Input.is_action_just_pressed("next_line"):
-		if tween and tween.is_running():
+		if is_instance_valid(tween) and tween.is_running():
 			tween.kill()
 			textbox.visible_ratio = 1.0
 		else:
 			advance_dialogue()
-	if Input.is_action_just_pressed("Option_1"):
-		if is_line_option_selection:
-			match current_line:
-				9:
-					is_advance_dialogue_enabled = true
-					is_line_option_selection = false
-					await FadeToBlack.fade_to_black(0.5)
-					get_tree().change_scene_to_file("res://Scenes/Forest/forest_scene.tscn")
-		else:
-			return
-	if Input.is_action_just_pressed("Option_2"):
-		if is_line_option_selection:
-			match current_line:
-				9:
-					is_advance_dialogue_enabled = true
-					is_line_option_selection = false
-					current_line += 2
-					show_current_line()
+	if is_line_option_selection:
+		if Input.is_action_just_pressed("Option_1"):
+			handle_options(1)
+		if Input.is_action_just_pressed("Option_2"):
+			handle_options(2)
+		if Input.is_action_just_pressed("Option_3"):
+			handle_options(3)
+	else:
+		return
+
+func go_to_line(line_index):
+	current_line = line_index
+	show_current_line()
+
+func handle_options(option: int) -> void:
+	match current_line:
+		9:
+			if option == 1:
+				await FadeToBlack.fade_to_black(0.5)
+				get_tree().change_scene_to_file("res://Scenes/Forest/forest_scene.tscn")
+			if option == 2:
+				await FadeToBlack.fade_to_black(0.5)
+				#finish scene change
+			if option == 3:
+				await FadeToBlack.fade_to_black(0.5)
+				#finish scene change
+
 
 func show_current_line():
 	if current_line < dialogue.size():
@@ -63,14 +70,16 @@ func show_current_line():
 		tween = create_tween()
 		var typing_duration = dialogue[current_line].length() * 0.03
 		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
+	if current_line in [9]:
+		is_advance_dialogue_enabled = false
+		is_line_option_selection = true
+	else:
+		is_advance_dialogue_enabled = true
+		is_line_option_selection = false
 
 func advance_dialogue():
 	if not is_advance_dialogue_enabled:
 		return
-	else:
-		current_line += 1
-		show_current_line()
-		match current_line:
-			9:
-				is_advance_dialogue_enabled = false
-				is_line_option_selection = true
+	match current_line:
+		_:
+			go_to_line(current_line + 1)

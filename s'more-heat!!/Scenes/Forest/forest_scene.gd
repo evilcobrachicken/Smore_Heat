@@ -30,20 +30,17 @@ func _process(_float) -> void:
 			textbox.visible_ratio = 1.0
 		else:
 			advance_dialogue()
-	if Input.is_action_just_pressed("Option_1"):
-		if is_line_option_selection:
+	if is_line_option_selection:
+		if Input.is_action_just_pressed("Option_1"):
 			handle_options(1)
-		else:
-			return
-	if Input.is_action_just_pressed("Option_2"):
-		if is_line_option_selection:
+		if Input.is_action_just_pressed("Option_2"):
 			handle_options(2)
-	if Input.is_action_just_pressed("Option_3"):
-		if is_line_option_selection:
+		if Input.is_action_just_pressed("Option_3"):
 			handle_options(3)
-	if Input.is_action_just_pressed("Option_4"):
-		if is_line_option_selection:
+		if Input.is_action_just_pressed("Option_4"):
 			handle_options(4)
+	else:
+		return
 
 func handle_options(option: int) -> void:
 	match current_line:
