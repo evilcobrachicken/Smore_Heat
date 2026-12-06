@@ -1,5 +1,7 @@
 extends Node
 
+var seen_intro: bool = false
+
 #good items
 var stick: bool = false
 var leaves: bool = false

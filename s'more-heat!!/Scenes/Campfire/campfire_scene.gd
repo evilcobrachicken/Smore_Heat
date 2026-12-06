@@ -20,7 +20,13 @@ var dialogue: Array[String] = [
 ]
 
 func _ready() -> void:
+	if Booleans.seen_intro:
+		current_line = 9
+	else:
+		current_line = 0
+		Booleans.seen_intro = true
 	show_current_line()
+	await FadeToBlack.fade_to_next_scene(0.5)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
