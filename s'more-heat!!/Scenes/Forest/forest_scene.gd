@@ -8,8 +8,8 @@ var tween: Tween
 var current_line: int = 0
 var dialogue: Array[String] = [
 	"'What a big forest! Hopefully there will be materials I can use here.'",
-	"The trees sway gently in the wind. What will you do?\n\n[1] Go to the field\n[2] Explore further inside the forest\n[3] Return to campsite\n[4] Look around the area",
-	"What will you do?\n\n[1] Go to the field\n[2] Explore further inside the forest\n[3] Return to campsite",
+	"The inside of the forest seems to grows darker. What will you do?\n\n[1] Explore further inside the forest\n[2] Return to campsite\n[3] Look around the area",
+	"The inside of the forest seems to grows darker. What will you do?\n\n[1] Explore further inside the forest\n[2] Return to campsite",
 	"Where will you look around?\n\n[1] Look around the ground\n[2] Look around the trees",
 	"Where will you look around?\n\n[1] Look around the ground",
 	"Where will you look around?\n\n[1] Look around the trees",
@@ -43,8 +43,6 @@ func _process(_float) -> void:
 			handle_options(2)
 		if Input.is_action_just_pressed("Option_3"):
 			handle_options(3)
-		if Input.is_action_just_pressed("Option_4"):
-			handle_options(4)
 	else:
 		return
 
@@ -53,16 +51,14 @@ func handle_options(option: int) -> void:
 		1, 2:
 			match option:
 				1:
-					pass
-				2:
 					if Booleans.flashlight:
 						go_to_line(14)
 					else:
 						go_to_line(13)
-				3:
+				2:
 					await FadeToBlack.fade_to_black(0.5)
 					get_tree().change_scene_to_file("res://Scenes/Campfire/campfire_scene.tscn")
-				4:
+				3:
 					if current_line == 1:
 						if Booleans.stick:
 							go_to_line(5)

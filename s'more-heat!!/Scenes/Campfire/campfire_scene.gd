@@ -16,7 +16,7 @@ var dialogue: Array[String] = [
 	"'I guess I'll have to find materials to keep this fire going.'",
 	"'The bigger the fire, the better!'",
 	"'I'll look around the area and see if I can find anything.'",
-	"Where will you go?\n\n[1] Go into the forest\n[2] Go into the field\n[3] Go to the beach"
+	"You look around. You see a forest to the east and a field to the west. You can also hear the sound of the beach. Where will you go?\n\n[1] Go into the forest\n[2] Go into the field\n[3] Go to the beach"
 ]
 
 func _ready() -> void:
@@ -57,7 +57,7 @@ func handle_options(option: int) -> void:
 				get_tree().change_scene_to_file("res://Scenes/Forest/forest_scene.tscn")
 			if option == 2:
 				await FadeToBlack.fade_to_black(0.5)
-				#finish scene change
+				get_tree().change_scene_to_file("res://Scenes/Field/field_scene.tscn")
 			if option == 3:
 				await FadeToBlack.fade_to_black(0.5)
 				#finish scene change
