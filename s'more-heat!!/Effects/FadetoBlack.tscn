@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://2gwsksrpvln3" path="res://Effects/fade_to_black.gd" id="1_ymn3g"]
 
-[node name="Fade_to_Black" type="CanvasLayer" unique_id=660925935]
+[node name="FadetoBlack" type="CanvasLayer" unique_id=660925935]
 script = ExtResource("1_ymn3g")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2026924571]
