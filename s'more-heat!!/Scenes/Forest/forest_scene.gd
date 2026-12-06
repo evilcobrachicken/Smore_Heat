@@ -97,7 +97,7 @@ func handle_options(option: int) -> void:
 				get_tree().change_scene_to_file("res://Scenes/DeepForest/deep_forest_scene.tscn")
 			if option == 2:
 				await FadeToBlack.fade_to_black(0.5)
-				# change scene
+				get_tree().change_scene_to_file("res://Scenes/Cave/cave_scene.tscn")
 			if option == 3:
 				if Booleans.stick and Booleans.leaves:
 					go_to_line(2)
