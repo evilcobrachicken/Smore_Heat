@@ -52,7 +52,7 @@ func handle_options(option: int) -> void:
 			match option:
 				1:
 					await FadeToBlack.fade_to_black(0.5)
-					pass #change scene
+					get_tree().change_scene_to_file("res://Scenes/River/river_scene.tscn")
 				2:
 					await FadeToBlack.fade_to_black(0.5)
 					get_tree().change_scene_to_file("res://Scenes/StrangersCamp/strangers_camp.tscn")
