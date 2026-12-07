@@ -12,7 +12,7 @@ var dialogue: Array[String] = [
 	"You can hear water dripping from the ceiling. What will you do?\n\n[1] Return to forest\n[2] Return to campsite",
 	"You slowly walk deeper into the cave. Suddenly, the light from your flashlight catches on something shiny!",
 	"You walk closer to inspect the item. It's an old coin!",
-	"'Maybe this could sell for something!'",
+	"'Maybe this could sell for something! It’s not like anyone needs this, right?'",
 	"Pick up the old coin?\n\n[1] Yes\n[2] No",
 	"You obtain an old coin!"
 ]

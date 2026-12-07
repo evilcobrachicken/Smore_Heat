@@ -7,7 +7,7 @@ var tween: Tween
 
 var current_line: int = 0
 var dialogue: Array[String] = [
-	"'What a big forest! Hopefully there will be materials I can use here.'",
+	"'What a big forest... Hopefully there will be materials I can use here.'",
 	"The inside of the forest seems to grows darker. What will you do?\n\n[1] Explore further inside the forest\n[2] Return to campsite\n[3] Look around the area",
 	"The inside of the forest seems to grows darker. What will you do?\n\n[1] Explore further inside the forest\n[2] Return to campsite",
 	"Where will you look around?\n\n[1] Look around the ground\n[2] Look around the trees",

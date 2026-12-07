@@ -16,8 +16,8 @@ var dialogue: Array[String] = [
 	"You check around the tall grass. You find a few strands of dried-up grass.",
 	"Pick up the dry grass?\n\n[1] Yes\n [2] No",
 	"You obtained some dry grass!",
-	"You see some leaves hanging off some low branches.",
-	"Pick some leaves?\n\n[1] Yes\n [2] No",
+	"You see flowers growing all across the meadow.",
+	"Pick some flowers?\n\n[1] Yes\n [2] No",
 	"You feel bad ripping the flowers from their natural habitat, but it's for the sake of your s'mores!",
 	"You obtained some flowers!",
 ]

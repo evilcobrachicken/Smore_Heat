@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cjmxo4fu0c2be"]
+
+[ext_resource type="Script" uid="uid://b6etmm6ucwfme" path="res://Scenes/StrangersCamp/strangers_camp.gd" id="1_npwfp"]
+[ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_xonod"]
+
+[node name="strangers_camp" type="Control" unique_id=2018136451]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_npwfp")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=826547885]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -250.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1812414881]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -225.0
+offset_right = -25.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_xonod")
+theme_override_font_sizes/font_size = 30
+autowrap_mode = 3
