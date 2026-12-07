@@ -61,7 +61,7 @@ func handle_options(option: int) -> void:
 				get_tree().change_scene_to_file("res://Scenes/Field/field_scene.tscn")
 			if option == 3:
 				await FadeToBlack.fade_to_black(0.5)
-				#finish scene change
+				get_tree().change_scene_to_file("res://Scenes/Beach/beach_scene.tscn")
 
 
 func show_current_line():

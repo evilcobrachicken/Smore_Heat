@@ -12,7 +12,7 @@ var nutmeg: bool = false
 var charcoal: bool = false
 var dry_grass: bool = false
 var egg_carton: bool = false
-var cotton_sweator: bool = false
+var cotton_sweater: bool = false
 
 var oil_barrel: bool = false
 
