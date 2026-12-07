@@ -22,13 +22,14 @@ func _ready() -> void:
 	await FadeToBlack.fade_to_next_scene(0.5)
 
 func _process(_float) -> void:
+	var is_typing: bool = is_instance_valid(tween) and tween.is_running()
 	if Input.is_action_just_pressed("next_line"):
-		if is_instance_valid(tween) and tween.is_running():
+		if is_typing:
 			tween.kill()
 			textbox.visible_ratio = 1.0
 		else:
 			advance_dialogue()
-	if is_line_option_selection:
+	if is_line_option_selection and not is_typing:
 		if Input.is_action_just_pressed("Option_1"):
 			handle_options(1)
 		if Input.is_action_just_pressed("Option_2"):

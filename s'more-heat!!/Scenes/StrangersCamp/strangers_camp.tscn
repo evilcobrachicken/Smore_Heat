@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://b6etmm6ucwfme" path="res://Scenes/StrangersCamp/strangers_camp.gd" id="1_npwfp"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_xonod"]
 
-[node name="strangers_camp" type="Control" unique_id=2018136451]
+[node name="strangers_camp_scene" type="Control" unique_id=2018136451]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
