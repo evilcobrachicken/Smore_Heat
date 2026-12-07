@@ -8,7 +8,7 @@ var tween: Tween
 var current_line: int = 0
 var dialogue: Array[String] = [
 	"You arrive at the empty beach. You listen to the sound of the waves crashing on the shore.",
-	"You see a river flowing into the ocean. There's also what seems to be a picnic area nearby. What will you do?\n1] Follow the river upstream\n[2] Go to the picnic area\n[3] Return to campsite\n[4] Look around the area",
+	"You see a river flowing into the ocean. There's also what seems to be a picnic area nearby. What will you do?\n[1] Follow the river upstream\n[2] Go to the picnic area\n[3] Return to campsite\n[4] Look around the area",
 	"You see a river flowing into the ocean. There's also what seems to be a picnic area nearby. What will you do?\n\n[1] Follow the river upstream\n[2] Go to the picnic area\n[3] Return to campsite",
 	"Where will you look around?\n\n[1] Dig around in the sand\n[2] Look around the water",
 	"Where will you look around?\n\n[1] Dig around in the sand",

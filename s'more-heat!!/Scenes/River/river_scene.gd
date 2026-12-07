@@ -7,7 +7,7 @@ var tween: Tween
 
 var current_line: int = 0
 var dialogue: Array[String] = [
-	"The field seems to stretch on endlessly. You can feel the wind blowing in your face.",
+	"You stop to look at the river and listen to the sound of rushing water.",
 	"There's a fishing rod! There's also a shop nearby. What will you do?\n[1] Go to the field\n[2] Follow the river downstream to the beach\n[3] Go into the shop\n[4] Return to campsite\n[5] Go fishing",
 	"There's a fishing rod! There's also a shop nearby. What will you do?\n\n[1] Go to the field\n[2] Follow the river downstream to the beach\n[3] Go into the shop\n[4] Return to campsite",
 	"You take the fishing rod and cast the line into the river.",
@@ -57,7 +57,7 @@ func handle_options(option: int) -> void:
 					get_tree().change_scene_to_file("res://Scenes/Beach/beach_scene.tscn")
 				3:
 					await FadeToBlack.fade_to_black(0.5)
-					# shop scene
+					get_tree().change_scene_to_file("res://Scenes/Shop/shop_scene.tscn")
 				4:
 					await FadeToBlack.fade_to_black(0.5)
 					get_tree().change_scene_to_file("res://Scenes/Campfire/campfire_scene.tscn")

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://jbw5h1uogrgj"]
+
+[ext_resource type="Script" uid="uid://bbugvybaf4lll" path="res://Scenes/Shop/shop_scene.gd" id="1_0nkbu"]
+[ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_62pxp"]
+
+[node name="shop_scene" type="Control" unique_id=739410581]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0nkbu")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=509318666]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -250.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1636755985]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -225.0
+offset_right = -25.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("1_62pxp")
+theme_override_font_sizes/font_size = 30
+autowrap_mode = 3

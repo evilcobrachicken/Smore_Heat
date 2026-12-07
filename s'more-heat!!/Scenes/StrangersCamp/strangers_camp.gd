@@ -13,7 +13,7 @@ var dialogue: Array[String] = [
 	"The camper notices you looking around.\n- Are you looking for something? What will you do?\n\n[1] Ask the camper for materials\n[2] Look around the campfire",
 	"The camper notices you looking around.\n- Are you looking for something? What will you do?\n\n[1] Ask the camper for materials",
 	"The camper notices you looking around.\n- Are you looking for something? What will you do?\n\n[1] Look around the campfire",
-	"You ask the camper if they have anything you can use to make s'mores.",
+	"'Do you have anything that I can use to make s'mores?'",
 	"- Hmm... I have a jar of cinnamon, but I can't just give it away for free. Maybe we could do a trade?",
 	"- That fish you have can work! I've been wanting to grill some fish by the fire.",
 	"Trade the fish for the cinnamon?\n\n[1] Yes\n[2] No",
