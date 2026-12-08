@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://5v8ab35uaboe" path="res://Scenes/SmoreEnding/smore_scene.gd" id="1_ifura"]
 [ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="2_rft4a"]
+[ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="3_p6wgp"]
 
 [node name="smore_scene" type="Control" unique_id=77210185]
 layout_mode = 3
@@ -11,6 +12,24 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ifura")
+
+[node name="ThrowMaterialsN" type="TextureRect" parent="." unique_id=1732075888]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
+texture = ExtResource("2_rft4a")
+
+[node name="ThrowMaterialsD" type="TextureRect" parent="." unique_id=733089042]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
+texture = ExtResource("2_rft4a")
+
+[node name="NoFireN" type="TextureRect" parent="." unique_id=1548286216]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
+texture = ExtResource("2_rft4a")
 
 [node name="SmallFireN" type="TextureRect" parent="." unique_id=79412813]
 layout_mode = 0
@@ -28,6 +47,12 @@ texture = ExtResource("2_rft4a")
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="NoFireD" type="TextureRect" parent="." unique_id=453917852]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
 texture = ExtResource("2_rft4a")
 
 [node name="SmallFireD" type="TextureRect" parent="." unique_id=1350145572]
@@ -89,3 +114,53 @@ layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 texture = ExtResource("2_rft4a")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2069184555]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -250.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=414397971]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -225.0
+offset_right = -25.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_p6wgp")
+theme_override_font_sizes/font_size = 30
+autowrap_mode = 3
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1684078285]
+layer = 2
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=795706319]
+custom_minimum_size = Vector2(300, 0)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -551.0
+offset_top = -200.0
+offset_right = 551.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_p6wgp")
+theme_override_font_sizes/font_size = 200
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
