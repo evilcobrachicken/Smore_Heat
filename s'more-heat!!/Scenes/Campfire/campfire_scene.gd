@@ -16,11 +16,14 @@ var dialogue: Array[String] = [
 	"'I guess I'll have to find materials to keep this fire going.'",
 	"'The bigger the fire, the better!'",
 	"'I'll look around the area and see if I can find anything.'",
-	"You look around. You see a forest to the east and a field to the west. You can also hear the sound of the beach. Where will you go?\n\n[1] Go into the forest\n[2] Go into the field\n[3] Go to the beach"
+	"You look around. You see a forest to the east and a field to the west. You can also hear the sound of the beach. Where will you go?\n\n[1] Go into the forest\n[2] Go into the field\n[3] Go to the beach",
+	"You realize that with all the time you spent searching around, the sun is about to rise. What will you do?\n\n[1] Wait until morning\n[2] Keep exploring",
 ]
 
 func _ready() -> void:
-	if Booleans.seen_intro:
+	if Booleans.good_ending_avaliable:
+		current_line = 10
+	elif Booleans.seen_intro:
 		current_line = 9
 	else:
 		current_line = 0
@@ -62,6 +65,12 @@ func handle_options(option: int) -> void:
 			if option == 3:
 				await FadeToBlack.fade_to_black(0.5)
 				get_tree().change_scene_to_file("res://Scenes/Beach/beach_scene.tscn")
+		10:
+			if option == 1:
+				await FadeToBlack.fade_to_black(0.5)
+				# change to campfire: morning
+			if option == 2:
+				go_to_line(9)
 
 
 func show_current_line():
@@ -71,7 +80,7 @@ func show_current_line():
 		tween = create_tween()
 		var typing_duration = dialogue[current_line].length() * 0.03
 		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
-	if current_line in [9]:
+	if current_line in [9, 10]:
 		is_advance_dialogue_enabled = false
 		is_line_option_selection = true
 	else:

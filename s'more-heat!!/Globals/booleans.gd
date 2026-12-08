@@ -30,11 +30,21 @@ var key: bool = false
 var old_coin: bool = false
 var fish: bool = false
 
-var good_ending = false
-var secret_ending = false
+var good_ending_avaliable = false
+var secret_ending_avaliable = false
 
 func _process(_float) -> void:
-	if stick and leaves and flowers and cinnamon and ginger and nutmeg and charcoal and dry_grass and egg_carton and cotton_sweater and not mushroom and not moldy_cheese and not trash:
-		good_ending = true
-	if not stick and not leaves and not flowers and not cinnamon and not ginger and not nutmeg and not charcoal and not dry_grass and not egg_carton and not cotton_sweater and mushroom and moldy_cheese and trash:
-		secret_ending = true
+	var all_good_items_collected = (
+		stick and leaves and flowers and cinnamon and ginger and nutmeg and charcoal and dry_grass and egg_carton and cotton_sweater
+	)
+	var all_bad_items_collected = (
+		mushroom and moldy_cheese and trash
+	)
+	var any_good_item = (
+		stick or leaves or flowers or cinnamon or ginger or nutmeg or charcoal or dry_grass or egg_carton or cotton_sweater
+	)
+	var any_bad_item = (
+		mushroom or moldy_cheese or trash
+	)
+	good_ending_avaliable = all_good_items_collected and not any_bad_item
+	secret_ending_avaliable = all_bad_items_collected and not any_good_item
