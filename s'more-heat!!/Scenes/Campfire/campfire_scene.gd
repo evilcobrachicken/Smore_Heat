@@ -21,11 +21,15 @@ var dialogue: Array[String] = [
 	"Waiting until morning will lock you out of all the other areas. Make sure you are done exploring before continuing!",
 	"Wait until morning?\n\n[1] Yes\n[2] No",
 	"Use all of your collected materials to make s'mores?\n\n[1] Yes\n[2] Go back to look for more materials",
+	"You stare at the materials you collected in disgust and horror. It seems like the time has come to finally make your s'mores.",
+	"Use all of your collected materials to make s'mores?\n\n[1] Yes\n[2] ...Yes?\n[3] yes..."
 ]
 
 func _ready() -> void:
 	if Booleans.good_ending_available:
 		current_line = 10
+	if Booleans.dog_poop:
+		current_line = 14
 	elif Booleans.seen_intro:
 		current_line = 9
 	else:
@@ -86,12 +90,22 @@ func handle_options(option: int) -> void:
 		13:
 			if option == 1:
 				await FadeToBlack.fade_to_black(0.5)
-				# s'more scene
+				get_tree().change_scene_to_file("res://Scenes/SmoreEnding/smore_scene.tscn")
 			if option == 2:
 				if Booleans.good_ending_available:
 					go_to_line(10)
 				else:
 					go_to_line(9)
+		15:
+			if option == 1:
+				await FadeToBlack.fade_to_black(0.5)
+				get_tree().change_scene_to_file("res://Scenes/SmoreEnding/smore_scene.tscn")
+			if option == 2:
+				await FadeToBlack.fade_to_black(0.5)
+				get_tree().change_scene_to_file("res://Scenes/SmoreEnding/smore_scene.tscn")
+			if option == 3:
+				await FadeToBlack.fade_to_black(0.5)
+				get_tree().change_scene_to_file("res://Scenes/SmoreEnding/smore_scene.tscn")
 
 func show_current_line():
 	if current_line < dialogue.size():
@@ -100,7 +114,7 @@ func show_current_line():
 		tween = create_tween()
 		var typing_duration = dialogue[current_line].length() * 0.03
 		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
-	if current_line in [9, 10, 12, 13]:
+	if current_line in [9, 10, 12, 13, 15]:
 		is_advance_dialogue_enabled = false
 		is_line_option_selection = true
 	else:

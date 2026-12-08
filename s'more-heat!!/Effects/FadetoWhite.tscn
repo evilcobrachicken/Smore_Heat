@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d1cd4cxb6fula"]
+
+[ext_resource type="Script" uid="uid://2gwsksrpvln3" path="res://Effects/fade_to_black.gd" id="1_bvmfw"]
+
+[node name="FadetoBlack" type="CanvasLayer" unique_id=660925935]
+script = ExtResource("1_bvmfw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2026924571]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

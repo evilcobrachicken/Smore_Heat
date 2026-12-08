@@ -62,7 +62,7 @@ func handle_options(option: int) -> void:
 					get_tree().change_scene_to_file("res://Scenes/River/river_scene.tscn")
 				2:
 					await FadeToBlack.fade_to_black(0.5)
-					# change scene
+					get_tree().change_scene_to_file("res://Scenes/PicnicArea/picnic_area.tscn")
 				3:
 					await FadeToBlack.fade_to_black(0.5)
 					get_tree().change_scene_to_file("res://Scenes/Campfire/campfire_scene.tscn")

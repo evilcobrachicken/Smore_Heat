@@ -52,13 +52,13 @@ func handle_options(option: int) -> void:
 		7:
 			if option == 1:
 				await FadeToBlack.fade_to_black(0.5)
-				# change to s'more scene
+				get_tree().change_scene_to_file("res://Scenes/SmoreEnding/smore_scene.tscn")
 			if option == 2:
 				await FadeToBlack.fade_to_black(0.5)
-				# change to s'more scene
+				get_tree().change_scene_to_file("res://Scenes/SmoreEnding/smore_scene.tscn")
 			if option == 3:
 				await FadeToBlack.fade_to_black(0.5)
-				# change to s'more scene
+				get_tree().change_scene_to_file("res://Scenes/SmoreEnding/smore_scene.tscn")
 
 func go_to_line(line_index):
 	current_line = line_index

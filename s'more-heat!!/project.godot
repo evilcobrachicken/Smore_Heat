@@ -11,12 +11,14 @@ config_version=5
 [application]
 
 config/name="S'more Heat!!"
+run/main_scene="uid://disutn43icxrn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [autoload]
 
 Booleans="*uid://c7udy58xaaw8e"
 FadeToBlack="*uid://bxnuyvt4i4ncx"
+FadetoWhite="*uid://d1cd4cxb6fula"
 
 [display]
 

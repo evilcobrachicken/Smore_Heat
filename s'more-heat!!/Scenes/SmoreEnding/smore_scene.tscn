@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://ctxfnyxnn7xc1"]
+
+[ext_resource type="Script" uid="uid://5v8ab35uaboe" path="res://Scenes/SmoreEnding/smore_scene.gd" id="1_ifura"]
+[ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="2_rft4a"]
+
+[node name="smore_scene" type="Control" unique_id=77210185]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ifura")
+
+[node name="SmallFireN" type="TextureRect" parent="." unique_id=79412813]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="MediumFireN" type="TextureRect" parent="." unique_id=590758368]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="BigFireN" type="TextureRect" parent="." unique_id=689422946]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="SmallFireD" type="TextureRect" parent="." unique_id=1350145572]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="MediumFireD" type="TextureRect" parent="." unique_id=306964247]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="BigFireD" type="TextureRect" parent="." unique_id=1172515124]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="GiantFire" type="TextureRect" parent="." unique_id=933680107]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="DubiousFire" type="TextureRect" parent="." unique_id=2020001562]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="SadSmore" type="TextureRect" parent="." unique_id=1592692053]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="NiceSmore" type="TextureRect" parent="." unique_id=1332745904]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="GoodSmore" type="TextureRect" parent="." unique_id=1843892808]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="GOATSmore" type="TextureRect" parent="." unique_id=1503247039]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="DubiousSmore" type="TextureRect" parent="." unique_id=796550145]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
