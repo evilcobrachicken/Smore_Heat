@@ -26,7 +26,7 @@ var dialogue: Array[String] = [
 	"Take the sweater?\n\n[1] Yes\n[2] No",
 	"You take the sweater out of the plastic bag.",
 	"'Sorry...' (not sorry).",
-	"You obtained a cotton sweater!",
+	"You obtain a cotton sweater!",
 ]
 
 func _ready() -> void:

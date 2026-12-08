@@ -24,7 +24,7 @@ var dialogue: Array[String] = [
 	"Pick some charcoal?\n\n[1] Yes\n[2] No",
 	"'Ow!' You juggle the charcoal between your hands like a hot potato.",
 	"The camper gives you a strange look, but ultimately decides not to say anything.",
-	"You obtained some charcoal!",
+	"You obtain some charcoal!",
 ]
 
 func _ready() -> void:

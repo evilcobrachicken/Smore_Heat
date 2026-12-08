@@ -15,11 +15,11 @@ var dialogue: Array[String] = [
 	"Where will you look around?\n\n[1] Look around the meadow",
 	"You check around the tall grass. You find a few strands of dried-up grass.",
 	"Pick up the dry grass?\n\n[1] Yes\n [2] No",
-	"You obtained some dry grass!",
+	"You obtain some dry grass!",
 	"You see flowers growing all across the meadow.",
 	"Pick some flowers?\n\n[1] Yes\n [2] No",
 	"You feel bad ripping the flowers from their natural habitat, but it's for the sake of your s'mores!",
-	"You obtained some flowers!",
+	"You obtain some flowers!",
 ]
 
 func _ready() -> void:

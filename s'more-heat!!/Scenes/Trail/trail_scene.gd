@@ -1,0 +1,76 @@
+extends Control
+
+var is_advance_dialogue_enabled: bool = true
+var is_line_option_selection: bool = false
+var tween: Tween
+@onready var textbox = $Label
+
+var current_line: int = 0
+var dialogue: Array[String] = [
+	"You go for a walk along a nearby trail, taking in the sights as you casually stroll along the path.",
+	"There's nothing to do but to keep walking. What will you do?\n\n[1] Continue walking",
+	"There's nothing to do but to keep walking. What will you do?\n\n[1] Return to campsite",
+	"You keep on walking along the path.",
+	"You look down and see some dog poop. Someone hasn't been cleaning up after their dog properly...",
+	"You want to ignore it, but a mysterious force forces you to pick it up.",
+	"Your face scrunches up in disgust as you hold it with your bare hands.",
+	"You obtain some dog poop!",
+]
+
+func _ready() -> void:
+	show_current_line()
+	await FadeToBlack.fade_to_next_scene(0.5)
+
+func _process(_float) -> void:
+	var is_typing: bool = is_instance_valid(tween) and tween.is_running()
+	if Input.is_action_just_pressed("next_line"):
+		if is_typing:
+			tween.kill()
+			textbox.visible_ratio = 1.0
+		else:
+			advance_dialogue()
+	if is_line_option_selection and not is_typing:
+		if Input.is_action_just_pressed("Option_1"):
+			handle_options(1)
+		if Input.is_action_just_pressed("Option_2"):
+			handle_options(2)
+	else:
+		return
+
+func handle_options(option: int) -> void:
+	match current_line:
+		1:
+			if option == 1:
+				go_to_line(3)
+		2:
+			if option == 1:
+				await FadeToBlack.fade_to_black(0.5)
+				get_tree().change_scene_to_file("res://Scenes/Campfire/campfire_scene.tscn")
+
+func go_to_line(line_index):
+	current_line = line_index
+	show_current_line()
+
+func show_current_line():
+	if current_line < dialogue.size():
+		textbox.text = dialogue[current_line]
+		textbox.visible_ratio = 0.0
+		tween = create_tween()
+		var typing_duration = dialogue[current_line].length() * 0.03
+		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
+	if current_line in [1, 2]:
+		is_advance_dialogue_enabled = false
+		is_line_option_selection = true
+	else:
+		is_advance_dialogue_enabled = true
+		is_line_option_selection = false
+
+func advance_dialogue():
+	if not is_advance_dialogue_enabled:
+		return
+	match current_line:
+		7:
+			Booleans.dog_poop = true
+			go_to_line(2)
+		_:
+			go_to_line(current_line + 1)

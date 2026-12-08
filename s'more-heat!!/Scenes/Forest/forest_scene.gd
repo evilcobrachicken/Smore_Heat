@@ -15,11 +15,11 @@ var dialogue: Array[String] = [
 	"Where will you look around?\n\n[1] Look around the trees",
 	"You look around and find some sticks lying on the ground.",
 	"Pick up the sticks?\n\n[1] Yes\n [2] No",
-	"You obtained some sticks!",
+	"You obtain some sticks!",
 	"You see some leaves hanging off some low branches.",
 	"Pick some leaves?\n\n[1] Yes\n [2] No",
 	"You pick a few leaves off of some of the trees.",
-	"You obtained some leaves!",
+	"You obtain some leaves!",
 	"'It's too dark to see anything up ahead... If only I had some source of light...'",
 	"You turn on the flashlight. A bright beam of light illuminates the path ahead.",
 	"There's a path leading deeper into the forest. You notice a cave nearby as well. Where will you go?\n\n[1] Go deeper into the forest\n[2] Go into the cave\n[3] Decide not to explore any further"

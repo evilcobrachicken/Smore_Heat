@@ -17,7 +17,9 @@ var dialogue: Array[String] = [
 	"Take the piece of moldy cheese?\n\n[1] Yes\n [2] No",
 	"Are you sure you want to take the piece of moldy cheese? ('I'll get sick if I eat this!')\n\n[1] Yes!!\n[2] No",
 	"Using two fingers, you lift the moldy cheese out of the basket. There's more mold than cheese.",
-	"You obtained some moldy cheese!",
+	"You obtain some moldy cheese!",
+	"Going on a walk will lock you out of all the other areas. Make sure you are done exploring before continuing!",
+	"Go for a walk?\n\n[1] Yes\n[2] No",
 ]
 
 func _ready() -> void:
@@ -56,7 +58,7 @@ func handle_options(option: int) -> void:
 					if current_line == 1:
 						go_to_line(4)
 					if current_line == 3:
-						pass # change to trail scene
+						go_to_line(11)
 		4:
 			if option == 1:
 				go_to_line(5)
@@ -70,6 +72,12 @@ func handle_options(option: int) -> void:
 				go_to_line(9)
 			if option == 2:
 				go_to_line(1)
+		12:
+			if option == 1:
+				await FadeToBlack.fade_to_black(0.5)
+				get_tree().change_scene_to_file("res://Scenes/Trail/trail_scene.tscn")
+			if option == 2:
+				go_to_line(3)
 
 func go_to_line(line_index):
 	current_line = line_index
@@ -82,7 +90,7 @@ func show_current_line():
 		tween = create_tween()
 		var typing_duration = dialogue[current_line].length() * 0.03
 		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
-	if current_line in [1, 2, 3, 4, 7, 8]:
+	if current_line in [1, 2, 3, 4, 7, 8, 12]:
 		is_advance_dialogue_enabled = false
 		is_line_option_selection = true
 	else:

@@ -19,7 +19,7 @@ var dialogue: Array[String] = [
 	"'Can I buy the ginger with this?'",
 	"The shopkeeper takes the coin and inspects it carefully.",
 	"- No way! This is a limited edition coin! I've been looking for this one for a long time! Here, you can have it!",
-	"You obtained some ginger!",
+	"You obtain some ginger!",
 	"You go through your pockets and realize you don't have any money.",
 	"'Um... Is it okay if I come back later?'",
 	"- Of course!",

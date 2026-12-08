@@ -15,7 +15,7 @@ var dialogue: Array[String] = [
 	"Quickly, you start reeling the line in.",
 	"After a fierce battle, you pull a fish out of the water!",
 	"Take the fish with you?\n\n[1] Yes\n [2] No",
-	"You obtained a fish!",
+	"You obtain a fish!",
 	"You decide to release the fish. 'Bye!' It flops back into the water with a splash.",
 ]
 

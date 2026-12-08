@@ -9,7 +9,7 @@ var current_line: int = 0
 var dialogue: Array[String] = [
 	"You wait by the campfire until the sun has risen.",
 	"'I should make my s'mores soon...' However, you notice something in the distance.",
-	"With the daylight, you can make out the sillouette of a building.",
+	"With the daylight, you can make out the silhouette of a building.",
 	"Your curiosity is piqued.\n\n[1] Go to the building",
 	"Slowly but surely, you manage to roll the barrel of oil back to your campsite.",
 	"With the last of your strength, you prop the barrel up next to your campfire.",
