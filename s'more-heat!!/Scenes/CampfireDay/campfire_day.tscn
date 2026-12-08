@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dy36jovj5c4n2"]
+
+[ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_7uhd4"]
+[ext_resource type="Script" uid="uid://swraxu3pessi" path="res://Scenes/CampfireDay/campfire_day.gd" id="1_rrqyo"]
+
+[node name="campfire_day" type="Control" unique_id=803013687]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rrqyo")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2105839620]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -250.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=461316219]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -225.0
+offset_right = -25.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("1_7uhd4")
+theme_override_font_sizes/font_size = 30
+autowrap_mode = 3

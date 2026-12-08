@@ -94,7 +94,7 @@ func advance_dialogue():
 		return
 	match current_line:
 		0:
-			if Booleans.secret_ending_avaliable:
+			if Booleans.secret_ending_available:
 				go_to_line(3)
 			elif Booleans.moldy_cheese:
 				go_to_line(2)

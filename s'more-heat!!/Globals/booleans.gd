@@ -30,8 +30,8 @@ var key: bool = false
 var old_coin: bool = false
 var fish: bool = false
 
-var good_ending_avaliable = false
-var secret_ending_avaliable = false
+var good_ending_available = false
+var secret_ending_available = false
 
 func _process(_float) -> void:
 	var all_good_items_collected = (
@@ -46,5 +46,5 @@ func _process(_float) -> void:
 	var any_bad_item = (
 		mushroom or moldy_cheese or trash
 	)
-	good_ending_avaliable = all_good_items_collected and not any_bad_item
-	secret_ending_avaliable = all_bad_items_collected and not any_good_item
+	good_ending_available = all_good_items_collected and not any_bad_item
+	secret_ending_available = all_bad_items_collected and not any_good_item
