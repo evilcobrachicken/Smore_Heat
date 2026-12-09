@@ -121,6 +121,96 @@ offset_right = 40.0
 offset_bottom = 40.0
 texture = ExtResource("2_rft4a")
 
+[node name="ItemStick" type="TextureRect" parent="." unique_id=1028126528]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemLeaf" type="TextureRect" parent="." unique_id=55087126]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemFlower" type="TextureRect" parent="." unique_id=1151105100]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemCinnamon" type="TextureRect" parent="." unique_id=691637240]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemGinger" type="TextureRect" parent="." unique_id=2003235940]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemNutmeg" type="TextureRect" parent="." unique_id=87246844]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemCharcoal" type="TextureRect" parent="." unique_id=1529621386]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemGrass" type="TextureRect" parent="." unique_id=8567205]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemEgg" type="TextureRect" parent="." unique_id=41549943]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemSweater" type="TextureRect" parent="." unique_id=405839789]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemOil" type="TextureRect" parent="." unique_id=1092828287]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemMushroom" type="TextureRect" parent="." unique_id=1632012238]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemCheese" type="TextureRect" parent="." unique_id=145054908]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemTrash" type="TextureRect" parent="." unique_id=293205146]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
+[node name="ItemPoop" type="TextureRect" parent="." unique_id=805776839]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2069184555]
 layout_mode = 1
 anchors_preset = 12

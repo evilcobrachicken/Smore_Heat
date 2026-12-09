@@ -2,6 +2,23 @@ extends Control
 
 var on_input_timer: bool = false
 var tween: Tween
+@onready var throw_materials_night = $ThrowMaterialsN
+@onready var throw_materials_day = $ThrowMaterialsD
+@onready var item_stick = $ItemStick
+@onready var item_leaf = $ItemLeaf
+@onready var item_flower = $ItemFlower
+@onready var item_cinnamon = $ItemCinnamon
+@onready var item_ginger = $ItemGinger
+@onready var item_nutmeg = $ItemNutmeg
+@onready var item_charcoal = $ItemCharcoal
+@onready var item_grass = $ItemGrass
+@onready var item_egg = $ItemEgg
+@onready var item_sweater = $ItemSweater
+@onready var item_oil = $ItemOil
+@onready var item_mushroom = $ItemMushroom
+@onready var item_cheese = $ItemCheese
+@onready var item_trash = $ItemTrash
+@onready var item_poop = $ItemPoop
 @onready var no_fire_neutral = $NoFireN
 @onready var small_fire_neutral = $SmallFireN
 @onready var med_fire_neutral = $MediumFireN
@@ -22,6 +39,8 @@ var tween: Tween
 @onready var big_textbox = $CanvasLayer/Label
 
 func _ready() -> void:
+	throw_materials_night.visible = false
+	throw_materials_day.visible = false
 	no_fire_neutral.visible = false
 	small_fire_neutral.visible = false
 	med_fire_neutral.visible = false
@@ -38,44 +57,62 @@ func _ready() -> void:
 	good_smore.visible = false
 	goat_smore.visible = false
 	dubious_smore.visible = false
+	item_stick.visible = false
+	item_leaf.visible = false
+	item_flower.visible = false
+	item_cinnamon.visible = false
+	item_ginger.visible = false
+	item_nutmeg.visible = false
+	item_charcoal.visible = false
+	item_grass.visible = false
+	item_egg.visible = false
+	item_sweater.visible = false
+	item_oil.visible = false
+	item_mushroom.visible = false
+	item_cheese.visible = false
+	item_trash.visible = false
+	item_poop.visible = false
+	
+	if Booleans.stick:
+		item_stick.visible = true
+	if Booleans.leaves:
+		item_leaf.visible = true
+	if Booleans.flowers:
+		item_flower.visible = true
+	if Booleans.cinnamon:
+		item_cinnamon.visible = true
+	if Booleans.ginger:
+		item_ginger.visible = true
+	if Booleans.nutmeg:
+		item_nutmeg.visible = true
+	if Booleans.charcoal:
+		item_charcoal.visible = true
+	if Booleans.dry_grass:
+		item_grass.visible = true
+	if Booleans.egg_carton:
+		item_egg.visible = true
+	if Booleans.cotton_sweater:
+		item_sweater.visible = true
 	if Booleans.oil_barrel:
-		on_input_timer = true
-		no_fire_good.visible = true
-		textbox.text = "Fire level: 0"
-		await FadeToBlack.fade_to_next_scene(0.5)
-		await get_tree().create_timer(1.0).timeout
-		textbox.text = "Fire level: 1"
-		await get_tree().create_timer(1.0).timeout
-		on_input_timer = false
-		await get_tree().create_timer(3.0).timeout
-		if textbox.text == "Fire level: 1":
-			textbox.text = "Fire level: 1\n\n\n\n\nPress [z] to continue"
-	elif Booleans.dog_poop:
-		on_input_timer = true
-		dubious_fire.visible = true
-		textbox.text = "Fire level: ???"
-		await FadeToBlack.fade_to_next_scene(0.5)
-		await get_tree().create_timer(2.0).timeout
-		on_input_timer = false
+		item_oil.visible = true
+	if Booleans.mushroom:
+		item_mushroom.visible = true
+	if Booleans.moldy_cheese:
+		item_cheese.visible = true
+	if Booleans.trash:
+		item_trash.visible = true
+	if Booleans.dog_poop:
+		item_poop.visible = true
+	
+	on_input_timer = true
+	textbox.text = "You throw the gathered materials into the campfire."
+	if Booleans.oil_barrel:
+		throw_materials_day.visible = true
 	else:
-		on_input_timer = true
-		no_fire_neutral.visible = true
-		textbox.text = "Fire level: 0"
-		await FadeToBlack.fade_to_next_scene(0.5)
-		if Booleans.number_good_items_collected == 0:
-			await get_tree().create_timer(1.0).timeout
-			on_input_timer = false
-			await get_tree().create_timer(2.0).timeout
-			if textbox.text == "Fire level: 0":
-				textbox.text = "Fire level: 0\n\n\n\n\nPress [z] to continue"
-		elif Booleans.number_good_items_collected >= 1:
-			await get_tree().create_timer(1.0).timeout
-			textbox.text = "Fire level: 1"
-			await get_tree().create_timer(1.0).timeout
-			on_input_timer = false
-			await get_tree().create_timer(3.0).timeout
-			if textbox.text == "Fire level: 1":
-				textbox.text = "Fire level: 1\n\n\n\n\nPress [z] to continue"
+		throw_materials_night.visible = true
+	await FadeToBlack.fade_to_next_scene(0.5)
+	await get_tree().create_timer(1.0).timeout
+	on_input_timer = false
 
 func _process(_float) -> void:
 	if Input.is_action_just_pressed("next_line"):
@@ -93,8 +130,55 @@ func _process(_float) -> void:
 			change_image()
 			
 func change_image():
+	if Booleans.oil_barrel and throw_materials_day.visible:
+		on_input_timer = true
+		await FadeToBlack.fade_to_black(0.7)
+		throw_materials_day.visible = false
+		no_fire_good.visible = true
+		textbox.text = "Fire level: 0"
+		await FadeToBlack.fade_to_next_scene(0.5)
+		await get_tree().create_timer(1.0).timeout
+		textbox.text = "Fire level: 1"
+		await get_tree().create_timer(1.0).timeout
+		on_input_timer = false
+		await get_tree().create_timer(3.0).timeout
+		if textbox.text == "Fire level: 1":
+			textbox.text = "Fire level: 1\n\n\n\n\nPress [z] to continue"
+	elif Booleans.dog_poop and throw_materials_night.visible:
+		on_input_timer = true
+		await FadeToBlack.fade_to_black(0.7)
+		throw_materials_night.visible = false
+		dubious_fire.visible = true
+		textbox.text = "Fire level: ???"
+		await FadeToBlack.fade_to_next_scene(0.5)
+		await get_tree().create_timer(2.0).timeout
+		on_input_timer = false
+		await get_tree().create_timer(3.0).timeout
+		if textbox.text == "Fire level: ???":
+			textbox.text = "Fire level: ???\n\n\n\n\nPress [z] to continue"
+	elif throw_materials_night.visible:
+		on_input_timer = true
+		await FadeToBlack.fade_to_black(0.7)
+		throw_materials_night.visible = false
+		no_fire_neutral.visible = true
+		textbox.text = "Fire level: 0"
+		await FadeToBlack.fade_to_next_scene(0.5)
+		if Booleans.number_good_items_collected == 0:
+			await get_tree().create_timer(1.0).timeout
+			on_input_timer = false
+			await get_tree().create_timer(2.0).timeout
+			if textbox.text == "Fire level: 0":
+				textbox.text = "Fire level: 0\n\n\n\n\nPress [z] to continue"
+		elif Booleans.number_good_items_collected >= 1:
+			await get_tree().create_timer(1.0).timeout
+			textbox.text = "Fire level: 1"
+			await get_tree().create_timer(1.0).timeout
+			on_input_timer = false
+			await get_tree().create_timer(3.0).timeout
+			if textbox.text == "Fire level: 1":
+				textbox.text = "Fire level: 1\n\n\n\n\nPress [z] to continue"
 	#good ending
-	if no_fire_good.visible:
+	elif no_fire_good.visible:
 		on_input_timer = true
 		await FadeToBlack.fade_to_black(0.7)
 		no_fire_good.visible = false
@@ -174,7 +258,7 @@ func change_image():
 		await get_tree().create_timer(1.5).timeout
 		await FadetoWhite.fade_to_next_scene(2.0)
 	#neutral ending
-	if no_fire_neutral.visible:
+	elif no_fire_neutral.visible:
 		on_input_timer = true
 		await FadeToBlack.fade_to_black(0.7)
 		no_fire_neutral.visible = false
@@ -271,7 +355,7 @@ func change_image():
 			if textbox.text == "Fire level: 8":
 				textbox.text = "Fire level: 8\n\n\n\n\nPress [z] to continue"
 	#secret ending
-	if dubious_fire.visible:
+	elif dubious_fire.visible:
 		on_input_timer = true
 		await FadetoWhite.fade_to_black(2.0)
 		dubious_fire.visible = false
@@ -282,20 +366,21 @@ func change_image():
 
 func neutral_endings():
 	on_input_timer = true
-	if Booleans.number_dubious_items_collected >= 1:
+	if Booleans.number_good_items_collected <= 1:
 		await FadetoWhite.fade_to_black(2.0)
+		no_fire_neutral.visible = false
+		sad_smore.visible = true
+		textbox.text = "You created a sad s'more. You have achieved the bad ending."
+		await get_tree().create_timer(1.5).timeout
+		await FadetoWhite.fade_to_next_scene(2.0)
+	elif Booleans.number_dubious_items_collected >= 1:
+		await FadetoWhite.fade_to_black(2.0)
+		no_fire_neutral.visible = false
 		small_fire_neutral.visible = false
 		med_fire_neutral.visible = false
 		big_fire_neutral.visible = false
 		ok_smore.visible = true
 		textbox.text = "You created an okay s'more. You have achieved a neutral ending."
-		await get_tree().create_timer(1.5).timeout
-		await FadetoWhite.fade_to_next_scene(2.0)
-	elif Booleans.number_good_items_collected <= 1:
-		await FadetoWhite.fade_to_black(2.0)
-		no_fire_neutral.visible = false
-		sad_smore.visible = true
-		textbox.text = "You created a sad s'more. You have achieved the bad ending."
 		await get_tree().create_timer(1.5).timeout
 		await FadetoWhite.fade_to_next_scene(2.0)
 	elif Booleans.number_good_items_collected <= 4:
