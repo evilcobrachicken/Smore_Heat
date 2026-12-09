@@ -23,7 +23,8 @@ var dialogue: Array[String] = [
 	"You shine your flashlight around the ground. You spot something shining on the ground!",
 	"'It's a key! I wonder what this is used for?'",
 	"Pick up the key?\n\n[1] Yes\n[2] No",
-	"You obtain a key!"
+	"You obtain a key!",
+	"You feel like there's something waiting for you around the picnic area..."
 ]
 
 func _ready() -> void:
@@ -124,12 +125,19 @@ func advance_dialogue():
 				go_to_line(2)
 		12:
 			Booleans.mushroom = true
-			if Booleans.mushroom and Booleans.key:
+			if Booleans.number_dubious_items_collected == 3:
+				go_to_line(17)
+			elif Booleans.mushroom and Booleans.key:
 				go_to_line(3)
 			else:
 				go_to_line(2)
 		16:
 			Booleans.key = true
+			if Booleans.mushroom and Booleans.key:
+				go_to_line(3)
+			else:
+				go_to_line(2)
+		17:
 			if Booleans.mushroom and Booleans.key:
 				go_to_line(3)
 			else:

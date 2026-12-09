@@ -31,7 +31,8 @@ var dialogue: Array[String] = [
 	"Are you sure you want to pick up the trash bag? ('I'm going to regret this so much...')\n\n[1] Yes!!\n[2] No",
 	"You pick up the trash bag. It's sticky and slimy.",
 	"'I need to wash my hands after this. And take a nice, long shower.'",
-	"You obtain some stinky trash!"
+	"You obtain some stinky trash!",
+	"You feel like there's something waiting for you around the picnic area..."
 ]
 
 func _ready() -> void:
@@ -175,6 +176,13 @@ func advance_dialogue():
 				go_to_line(1)
 		24:
 			Booleans.trash = true
+			if Booleans.number_dubious_items_collected == 3:
+				go_to_line(25)
+			elif Booleans.flashlight and Booleans.egg_carton:
+				go_to_line(2)
+			else:
+				go_to_line(1)
+		25:
 			if Booleans.flashlight and Booleans.egg_carton:
 				go_to_line(2)
 			else:

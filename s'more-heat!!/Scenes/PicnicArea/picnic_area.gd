@@ -14,12 +14,13 @@ var dialogue: Array[String] = [
 	"Where will you look around?\n\n[1] Check out the abandoned picnic basket",
 	"You inspect the basket. It looks like it's been there for a long while. Someone forgot to take this back with them.",
 	"You open the basket. Inside, there's a piece of moldy cheese.",
-	"Take the piece of moldy cheese?\n\n[1] Yes\n [2] No",
+	"Take the piece of moldy cheese?\n\n[1] Yes\n[2] No",
 	"Are you sure you want to take the piece of moldy cheese? ('I'll get sick if I eat this!')\n\n[1] Yes!!\n[2] No",
 	"Using two fingers, you lift the moldy cheese out of the basket. There's more mold than cheese.",
 	"You obtain some moldy cheese!",
 	"Going on a walk will lock you out of all the other areas. Make sure you are done exploring before continuing!",
 	"Go for a walk?\n\n[1] Yes\n[2] No",
+	"You feel like there's something waiting for you around the picnic area..."
 ]
 
 func _ready() -> void:
@@ -110,6 +111,14 @@ func advance_dialogue():
 				go_to_line(1)
 		10:
 			Booleans.moldy_cheese = true
-			go_to_line(2)
+			if Booleans.secret_ending_available:
+				go_to_line(13)
+			else:
+				go_to_line(2)
+		13:
+			if Booleans.secret_ending_available:
+				go_to_line(3)
+			else:
+				go_to_line(2)
 		_:
 			go_to_line(current_line + 1)

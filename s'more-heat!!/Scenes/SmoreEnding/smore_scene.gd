@@ -282,7 +282,16 @@ func change_image():
 
 func neutral_endings():
 	on_input_timer = true
-	if Booleans.number_good_items_collected <= 1:
+	if Booleans.number_dubious_items_collected >= 1:
+		await FadetoWhite.fade_to_black(2.0)
+		small_fire_neutral.visible = false
+		med_fire_neutral.visible = false
+		big_fire_neutral.visible = false
+		ok_smore.visible = true
+		textbox.text = "You created an okay s'more. You have achieved a neutral ending."
+		await get_tree().create_timer(1.5).timeout
+		await FadetoWhite.fade_to_next_scene(2.0)
+	elif Booleans.number_good_items_collected <= 1:
 		await FadetoWhite.fade_to_black(2.0)
 		no_fire_neutral.visible = false
 		sad_smore.visible = true

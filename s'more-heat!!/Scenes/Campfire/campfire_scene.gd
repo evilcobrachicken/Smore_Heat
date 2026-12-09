@@ -22,14 +22,17 @@ var dialogue: Array[String] = [
 	"Wait until morning?\n\n[1] Yes\n[2] No",
 	"Use all of your collected materials to make s'mores?\n\n[1] Yes\n[2] Go back to look for more materials",
 	"You stare at the materials you collected in disgust and horror. It seems like the time has come to finally make your s'mores.",
-	"Use all of your collected materials to make s'mores?\n\n[1] Yes\n[2] ...Yes?\n[3] yes..."
+	"Use all of your collected materials to make s'mores?\n\n[1] Yes\n[2] ...Yes?\n[3] yes...",
+	"You feel like there's something waiting for you around the picnic area..."
 ]
 
 func _ready() -> void:
 	if Booleans.good_ending_available:
 		current_line = 10
-	if Booleans.dog_poop:
+	elif Booleans.dog_poop:
 		current_line = 14
+	elif Booleans.secret_ending_available:
+		current_line = 16
 	elif Booleans.seen_intro:
 		current_line = 9
 	else:
@@ -125,5 +128,7 @@ func advance_dialogue():
 	if not is_advance_dialogue_enabled:
 		return
 	match current_line:
+		16:
+			go_to_line(9)
 		_:
 			go_to_line(current_line + 1)
