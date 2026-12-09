@@ -133,6 +133,17 @@ func change_image():
 	if Booleans.oil_barrel and throw_materials_day.visible:
 		on_input_timer = true
 		await FadeToBlack.fade_to_black(0.7)
+		item_stick.visible = false
+		item_leaf.visible = false
+		item_flower.visible = false
+		item_cinnamon.visible = false
+		item_ginger.visible = false
+		item_nutmeg.visible = false
+		item_charcoal.visible = false
+		item_grass.visible = false
+		item_egg.visible = false
+		item_sweater.visible = false
+		item_oil.visible = false
 		throw_materials_day.visible = false
 		no_fire_good.visible = true
 		textbox.text = "Fire level: 0"
@@ -147,6 +158,10 @@ func change_image():
 	elif Booleans.dog_poop and throw_materials_night.visible:
 		on_input_timer = true
 		await FadeToBlack.fade_to_black(0.7)
+		item_mushroom.visible = false
+		item_cheese.visible = false
+		item_trash.visible = false
+		item_poop.visible = false
 		throw_materials_night.visible = false
 		dubious_fire.visible = true
 		textbox.text = "Fire level: ???"
@@ -159,6 +174,19 @@ func change_image():
 	elif throw_materials_night.visible:
 		on_input_timer = true
 		await FadeToBlack.fade_to_black(0.7)
+		item_stick.visible = false
+		item_leaf.visible = false
+		item_flower.visible = false
+		item_cinnamon.visible = false
+		item_ginger.visible = false
+		item_nutmeg.visible = false
+		item_charcoal.visible = false
+		item_grass.visible = false
+		item_egg.visible = false
+		item_sweater.visible = false
+		item_mushroom.visible = false
+		item_cheese.visible = false
+		item_trash.visible = false
 		throw_materials_night.visible = false
 		no_fire_neutral.visible = true
 		textbox.text = "Fire level: 0"

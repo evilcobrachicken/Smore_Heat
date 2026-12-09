@@ -19,6 +19,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 Booleans="*uid://c7udy58xaaw8e"
 FadeToBlack="*uid://bxnuyvt4i4ncx"
 FadetoWhite="*uid://d1cd4cxb6fula"
+TranslucentBackground="*uid://bftacd37tiqnj"
 
 [display]
 

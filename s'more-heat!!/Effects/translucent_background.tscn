@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bftacd37tiqnj"]
+
+[ext_resource type="Script" uid="uid://vcfyiph3sm4k" path="res://Effects/translucent_background.gd" id="1_01r8h"]
+
+[node name="TranslucentBackground" type="CanvasLayer" unique_id=1408045277]
+script = ExtResource("1_01r8h")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=818986602]
+offset_right = 1152.0
+offset_bottom = 398.0
+color = Color(0, 0, 0, 0.2)

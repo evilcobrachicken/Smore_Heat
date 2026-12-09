@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://5v8ab35uaboe" path="res://Scenes/SmoreEnding/smore_scene.gd" id="1_ifura"]
 [ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="2_rft4a"]
+[ext_resource type="Texture2D" uid="uid://id6ls1qm65n1" path="res://Assets/Art/Dog Poop.png" id="3_4ng4w"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="3_p6wgp"]
 
 [node name="smore_scene" type="Control" unique_id=77210185]
@@ -207,9 +208,12 @@ texture = ExtResource("2_rft4a")
 
 [node name="ItemPoop" type="TextureRect" parent="." unique_id=805776839]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+offset_left = 461.0
+offset_top = 246.0
+offset_right = 561.0006
+offset_bottom = 346.0
+texture = ExtResource("3_4ng4w")
+expand_mode = 1
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2069184555]
 layout_mode = 1
