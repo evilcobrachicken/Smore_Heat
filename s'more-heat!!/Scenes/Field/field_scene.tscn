@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://bqsnfc22862un" path="res://Scenes/Field/field_scene.gd" id="1_4e4rn"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_c3tsu"]
+[ext_resource type="Texture2D" uid="uid://dvl7tkp0qlrno" path="res://Assets/Art/Flower.png" id="3_gqsqi"]
+[ext_resource type="Texture2D" uid="uid://dce4o5p2vfsl0" path="res://Assets/Art/Dry Grass.png" id="4_ifvlh"]
 
 [node name="field_scene" type="Control" unique_id=1672500558]
 layout_mode = 3
@@ -39,3 +41,27 @@ grow_vertical = 0
 theme_override_fonts/font = ExtResource("1_c3tsu")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=23597030]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1791837251]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("3_gqsqi")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1482712538]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer2" unique_id=818462148]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("4_ifvlh")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true

@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://b6etmm6ucwfme" path="res://Scenes/StrangersCamp/strangers_camp.gd" id="1_npwfp"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_xonod"]
+[ext_resource type="Texture2D" uid="uid://b7fj2e8x8fgm6" path="res://Assets/Art/Cinnamon.png" id="3_uw3is"]
+[ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="4_p6i3v"]
 
 [node name="strangers_camp_scene" type="Control" unique_id=2018136451]
 layout_mode = 3
@@ -39,3 +41,27 @@ grow_vertical = 0
 theme_override_fonts/font = ExtResource("2_xonod")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1805090471]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1803410583]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("3_uw3is")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=210061627]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer2" unique_id=778416141]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("4_p6i3v")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true

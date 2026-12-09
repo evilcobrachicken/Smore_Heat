@@ -1,9 +1,14 @@
 extends Control
 
+var image_loading: bool = false
 var is_advance_dialogue_enabled: bool = true
 var is_line_option_selection: bool = false
-var tween: Tween
+var tween_text: Tween
+var tween_image: Tween
 @onready var textbox = $Label
+@onready var item_flashlight = $CanvasLayer/TextureRect
+@onready var carton = $CanvasLayer2/TextureRect
+@onready var trash_bag = $CanvasLayer3/TextureRect
 
 var current_line: int = 0
 var dialogue: Array[String] = [
@@ -37,13 +42,16 @@ var dialogue: Array[String] = [
 
 func _ready() -> void:
 	show_current_line()
+	item_flashlight.modulate.a = 0.0
+	carton.modulate.a = 0.0
+	trash_bag.modulate.a = 0.0
 	await FadeToBlack.fade_to_next_scene(0.5)
 
 func _process(_float) -> void:
-	var is_typing: bool = is_instance_valid(tween) and tween.is_running()
+	var is_typing: bool = is_instance_valid(tween_text) and tween_text.is_running()
 	if Input.is_action_just_pressed("next_line"):
 		if is_typing:
-			tween.kill()
+			tween_text.kill()
 			textbox.visible_ratio = 1.0
 		else:
 			advance_dialogue()
@@ -143,15 +151,36 @@ func show_current_line():
 	if current_line < dialogue.size():
 		textbox.text = dialogue[current_line]
 		textbox.visible_ratio = 0.0
-		tween = create_tween()
+		tween_text = create_tween()
 		var typing_duration = dialogue[current_line].length() * 0.03
-		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
+		tween_text.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
 	if current_line in [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 16, 20, 21]:
 		is_advance_dialogue_enabled = false
 		is_line_option_selection = true
 	else:
 		is_advance_dialogue_enabled = true
 		is_line_option_selection = false
+	if current_line in [13]:
+		image_loading = true
+		tween_image = create_tween()
+		tween_image.tween_property(item_flashlight, "modulate:a", 1.0, 1.0)
+		TranslucentBackground.fade_in(1.0)
+		await tween_image.finished
+		image_loading = false
+	if current_line in [17]:
+		image_loading = true
+		tween_image = create_tween()
+		tween_image.tween_property(carton, "modulate:a", 1.0, 1.0)
+		TranslucentBackground.fade_in(1.0)
+		await tween_image.finished
+		image_loading = false
+	if current_line in [24]:
+		image_loading = true
+		tween_image = create_tween()
+		tween_image.tween_property(trash_bag, "modulate:a", 1.0, 1.0)
+		TranslucentBackground.fade_in(1.0)
+		await tween_image.finished
+		image_loading = false
 
 func advance_dialogue():
 	if not is_advance_dialogue_enabled:
@@ -164,18 +193,27 @@ func advance_dialogue():
 				go_to_line(1)
 		13:
 			Booleans.flashlight = true
+			tween_image = create_tween()
+			tween_image.tween_property(item_flashlight, "modulate:a", 0.0, 1.0)
+			TranslucentBackground.fade_out(1.0)
 			if Booleans.trash and Booleans.egg_carton:
 				go_to_line(2)
 			else:
 				go_to_line(1)
 		17:
 			Booleans.egg_carton = true
+			tween_image = create_tween()
+			tween_image.tween_property(carton, "modulate:a", 0.0, 1.0)
+			TranslucentBackground.fade_out(1.0)
 			if Booleans.flashlight and Booleans.trash:
 				go_to_line(2)
 			else:
 				go_to_line(1)
 		24:
 			Booleans.trash = true
+			tween_image = create_tween()
+			tween_image.tween_property(trash_bag, "modulate:a", 0.0, 1.0)
+			TranslucentBackground.fade_out(1.0)
 			if Booleans.number_dubious_items_collected == 3:
 				go_to_line(25)
 			elif Booleans.flashlight and Booleans.egg_carton:

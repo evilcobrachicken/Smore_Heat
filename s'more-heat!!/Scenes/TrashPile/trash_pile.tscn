@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://bwyv2ouwt7inr" path="res://Scenes/TrashPile/trash_pile.gd" id="1_infmw"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_bylt8"]
+[ext_resource type="Texture2D" uid="uid://tiwean7y80h4" path="res://Assets/Art/Flashlight.png" id="3_o2gin"]
+[ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="4_55kyi"]
 
 [node name="trash_pile_scene" type="Control" unique_id=18132005]
 layout_mode = 3
@@ -39,3 +41,39 @@ grow_vertical = 0
 theme_override_fonts/font = ExtResource("2_bylt8")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1396277311]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=2098347345]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("3_o2gin")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=654650062]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer2" unique_id=327259322]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("4_55kyi")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="." unique_id=2102227061]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer3" unique_id=418564076]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("4_55kyi")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b1b462u167jyu" path="res://Scenes/Cave/cave_scene.gd" id="1_ru3ls"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_4upv1"]
+[ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="3_sbb7b"]
 
 [node name="cave_scene" type="Control" unique_id=1690588976]
 layout_mode = 3
@@ -39,3 +40,15 @@ grow_vertical = 0
 theme_override_fonts/font = ExtResource("2_4upv1")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=403133926]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1778172035]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("3_sbb7b")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true

@@ -1,16 +1,20 @@
 extends Control
 
+var image_loading: bool = false
 var is_advance_dialogue_enabled: bool = true
 var is_line_option_selection: bool = false
-var tween: Tween
+var tween_text: Tween
+var tween_image: Tween
 @onready var textbox = $Label
+@onready var item_key = $CanvasLayer/TextureRect
+@onready var shroom = $CanvasLayer2/TextureRect
 
 var current_line: int = 0
 var dialogue: Array[String] = [
 	"You arrive in the darkest part of the forest.",
 	"'It's so dark here... I hope nothing tries to eat me.'",
-	"You can barely see in front of you. What will you do?\n\n[1] Return to forest\n[2]Return to campsite\n[3] Look around the area",
-	"What will you do?\n\n[1] Return to forest\n[2]Return to campsite\n",
+	"You can barely see in front of you. What will you do?\n\n[1] Return to forest\n[2] Return to campsite\n[3] Look around the area",
+	"What will you do?\n\n[1] Return to forest\n[2] Return to campsite\n",
 	"Where will you look around?\n\n[1] Look around the ground\n[2] Look around the trees",
 	"Where will you look around?\n\n[1] Look around the ground",
 	"Where will you look around?\n\n[1] Look around the trees",
@@ -29,13 +33,15 @@ var dialogue: Array[String] = [
 
 func _ready() -> void:
 	show_current_line()
+	item_key.modulate.a = 0.0
+	shroom.modulate.a = 0.0
 	await FadeToBlack.fade_to_next_scene(0.5)
 
 func _process(_float) -> void:
-	var is_typing: bool = is_instance_valid(tween) and tween.is_running()
+	var is_typing: bool = is_instance_valid(tween_text) and tween_text.is_running()
 	if Input.is_action_just_pressed("next_line"):
 		if is_typing:
-			tween.kill()
+			tween_text.kill()
 			textbox.visible_ratio = 1.0
 		else:
 			advance_dialogue()
@@ -104,15 +110,29 @@ func show_current_line():
 	if current_line < dialogue.size():
 		textbox.text = dialogue[current_line]
 		textbox.visible_ratio = 0.0
-		tween = create_tween()
+		tween_text = create_tween()
 		var typing_duration = dialogue[current_line].length() * 0.03
-		tween.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
+		tween_text.tween_property(textbox, "visible_ratio", 1.0, typing_duration)
 	if current_line in [2, 3, 4, 5, 6, 8, 9, 15]:
 		is_advance_dialogue_enabled = false
 		is_line_option_selection = true
 	else:
 		is_advance_dialogue_enabled = true
 		is_line_option_selection = false
+	if current_line in [12]:
+		image_loading = true
+		tween_image = create_tween()
+		tween_image.tween_property(shroom, "modulate:a", 1.0, 1.0)
+		TranslucentBackground.fade_in(1.0)
+		await tween_image.finished
+		image_loading = false
+	if current_line in [16]:
+		image_loading = true
+		tween_image = create_tween()
+		tween_image.tween_property(item_key, "modulate:a", 1.0, 1.0)
+		TranslucentBackground.fade_in(1.0)
+		await tween_image.finished
+		image_loading = false
 
 func advance_dialogue():
 	if not is_advance_dialogue_enabled:
@@ -125,6 +145,9 @@ func advance_dialogue():
 				go_to_line(2)
 		12:
 			Booleans.mushroom = true
+			tween_image = create_tween()
+			tween_image.tween_property(shroom, "modulate:a", 0.0, 1.0)
+			TranslucentBackground.fade_out(1.0)
 			if Booleans.number_dubious_items_collected == 3:
 				go_to_line(17)
 			elif Booleans.mushroom and Booleans.key:
@@ -133,6 +156,9 @@ func advance_dialogue():
 				go_to_line(2)
 		16:
 			Booleans.key = true
+			tween_image = create_tween()
+			tween_image.tween_property(item_key, "modulate:a", 0.0, 1.0)
+			TranslucentBackground.fade_out(1.0)
 			if Booleans.mushroom and Booleans.key:
 				go_to_line(3)
 			else:

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dkr5e1qbgjm4g" path="res://Scenes/AbandonedBuilding/abandoned_building.gd" id="1_p12no"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_r8856"]
+[ext_resource type="Texture2D" uid="uid://cqyxy3lb7v67l" path="res://Assets/Art/Oil Barrel.png" id="3_r8856"]
 
 [node name="abandoned_building" type="Control" unique_id=463820383]
 layout_mode = 3
@@ -39,3 +40,15 @@ grow_vertical = 0
 theme_override_fonts/font = ExtResource("2_r8856")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2009235376]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1434707454]
+offset_left = 426.0
+offset_top = 49.0
+offset_right = 726.0
+offset_bottom = 349.0
+texture = ExtResource("3_r8856")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
