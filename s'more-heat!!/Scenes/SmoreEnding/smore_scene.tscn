@@ -91,6 +91,12 @@ offset_right = 40.0
 offset_bottom = 40.0
 texture = ExtResource("2_rft4a")
 
+[node name="OkSmore" type="TextureRect" parent="." unique_id=200086143]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_rft4a")
+
 [node name="NiceSmore" type="TextureRect" parent="." unique_id=1332745904]
 layout_mode = 0
 offset_right = 40.0
