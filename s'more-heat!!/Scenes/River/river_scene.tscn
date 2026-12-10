@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c8qbrulq4bfhp" path="res://Scenes/River/river_scene.gd" id="1_bfidq"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_4cj76"]
-[ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="3_4cj76"]
+[ext_resource type="Texture2D" uid="uid://buh1mi0tdbkjf" path="res://Assets/Art/Feesh.png" id="3_4cj76"]
 
 [node name="river_scene" type="Control" unique_id=1193500469]
 layout_mode = 3

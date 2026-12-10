@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://epuy3tmln4hc" path="res://Scenes/PicnicArea/picnic_area.gd" id="1_mwdqo"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_8cjok"]
-[ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="3_8cjok"]
+[ext_resource type="Texture2D" uid="uid://bcijpdnmnliro" path="res://Assets/Art/Moldy Cheese.png" id="3_8cjok"]
 
 [node name="picnic_area_scene" type="Control" unique_id=1873016955]
 layout_mode = 3

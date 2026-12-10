@@ -13,6 +13,9 @@
 [ext_resource type="Texture2D" uid="uid://bxlidw72uv50r" path="res://Assets/Art/Game Jam Items mushroom.png" id="4_3peya"]
 [ext_resource type="Texture2D" uid="uid://b7fj2e8x8fgm6" path="res://Assets/Art/Cinnamon.png" id="4_jy5j6"]
 [ext_resource type="Texture2D" uid="uid://bbi8bstp8p86w" path="res://Assets/Art/Leaf.png" id="4_yvbpd"]
+[ext_resource type="Texture2D" uid="uid://5hqn8sjopuyt" path="res://Assets/Art/Charcoal.png" id="9_ffp4i"]
+[ext_resource type="Texture2D" uid="uid://bcijpdnmnliro" path="res://Assets/Art/Moldy Cheese.png" id="12_yvbpd"]
+[ext_resource type="Texture2D" uid="uid://b8leyxb6bc2o5" path="res://Assets/Art/Trash.png" id="14_vuvru"]
 
 [node name="smore_scene" type="Control" unique_id=77210185]
 layout_mode = 3
@@ -191,9 +194,12 @@ expand_mode = 1
 
 [node name="ItemCharcoal" type="TextureRect" parent="." unique_id=1529621386]
 layout_mode = 0
-offset_right = 100.0
-offset_bottom = 100.0
-texture = ExtResource("2_rft4a")
+offset_left = 800.0
+offset_top = 292.0
+offset_right = 900.0
+offset_bottom = 392.0
+rotation = 0.26529005
+texture = ExtResource("9_ffp4i")
 expand_mode = 1
 
 [node name="ItemGrass" type="TextureRect" parent="." unique_id=8567205]
@@ -243,19 +249,20 @@ expand_mode = 1
 [node name="ItemCheese" type="TextureRect" parent="." unique_id=145054908]
 layout_mode = 0
 offset_left = 350.0
-offset_top = 175.0
+offset_top = 215.0
 offset_right = 450.0
-offset_bottom = 275.0
-texture = ExtResource("2_rft4a")
+offset_bottom = 315.0
+rotation = -0.26529005
+texture = ExtResource("12_yvbpd")
 expand_mode = 1
 
 [node name="ItemTrash" type="TextureRect" parent="." unique_id=293205146]
 layout_mode = 0
-offset_left = 692.0
-offset_top = 188.0
-offset_right = 792.0
-offset_bottom = 288.0
-texture = ExtResource("2_rft4a")
+offset_left = 660.0
+offset_top = 210.0
+offset_right = 760.0
+offset_bottom = 310.0
+texture = ExtResource("14_vuvru")
 expand_mode = 1
 
 [node name="ItemPoop" type="TextureRect" parent="." unique_id=805776839]
