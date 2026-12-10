@@ -2,6 +2,8 @@
 
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_7uhd4"]
 [ext_resource type="Script" uid="uid://swraxu3pessi" path="res://Scenes/CampfireDay/campfire_day.gd" id="1_rrqyo"]
+[ext_resource type="AudioStream" uid="uid://dhouyuj31mbpp" path="res://Assets/Ambience/414098__felixblume__forest-quiet-atmosphere-with-some-birds-edited.wav" id="3_muxh6"]
+[ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="4_0irsb"]
 
 [node name="campfire_day" type="Control" unique_id=803013687]
 layout_mode = 3
@@ -39,3 +41,11 @@ grow_vertical = 0
 theme_override_fonts/font = ExtResource("1_7uhd4")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1083092577]
+stream = ExtResource("3_muxh6")
+autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1271268902]
+stream = ExtResource("4_0irsb")
+autoplay = true

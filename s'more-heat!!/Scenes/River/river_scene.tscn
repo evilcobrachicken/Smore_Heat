@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c8qbrulq4bfhp" path="res://Scenes/River/river_scene.gd" id="1_bfidq"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_4cj76"]
 [ext_resource type="Texture2D" uid="uid://buh1mi0tdbkjf" path="res://Assets/Art/Feesh.png" id="3_4cj76"]
+[ext_resource type="AudioStream" uid="uid://c4ft23phrojd8" path="res://Assets/Ambience/420557__marcmatthewsmusic__river_02.wav" id="4_1ckmp"]
 
 [node name="river_scene" type="Control" unique_id=1193500469]
 layout_mode = 3
@@ -52,3 +53,7 @@ offset_bottom = 349.0
 texture = ExtResource("3_4cj76")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1251266439]
+stream = ExtResource("4_1ckmp")
+autoplay = true

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dkr5e1qbgjm4g" path="res://Scenes/AbandonedBuilding/abandoned_building.gd" id="1_p12no"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_r8856"]
 [ext_resource type="Texture2D" uid="uid://cqyxy3lb7v67l" path="res://Assets/Art/Oil Barrel.png" id="3_r8856"]
+[ext_resource type="AudioStream" uid="uid://dhouyuj31mbpp" path="res://Assets/Ambience/414098__felixblume__forest-quiet-atmosphere-with-some-birds-edited.wav" id="4_al6q3"]
 
 [node name="abandoned_building" type="Control" unique_id=463820383]
 layout_mode = 3
@@ -52,3 +53,7 @@ offset_bottom = 349.0
 texture = ExtResource("3_r8856")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1703639710]
+stream = ExtResource("4_al6q3")
+autoplay = true

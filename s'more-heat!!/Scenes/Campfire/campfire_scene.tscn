@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ctl6r4vtftjjw" path="res://Scenes/Campfire/campfire_scene.gd" id="1_lbyvu"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_uolai"]
+[ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="3_uolai"]
 
 [node name="Campfire Scene" type="Control" unique_id=1206589525]
 layout_mode = 3
@@ -39,3 +40,7 @@ grow_vertical = 0
 theme_override_fonts/font = ExtResource("2_uolai")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=931119094]
+stream = ExtResource("3_uolai")
+autoplay = true

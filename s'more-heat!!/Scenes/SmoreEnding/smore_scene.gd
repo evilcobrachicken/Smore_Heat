@@ -37,6 +37,9 @@ var tween: Tween
 @onready var dubious_smore = $DubiousSmore
 @onready var textbox = $Label
 @onready var big_textbox = $CanvasLayer/Label
+@onready var wind_sfx = $AudioStreamPlayer
+@onready var small_fire_sfx = $AudioStreamPlayer2
+@onready var big_fire_sfx = $AudioStreamPlayer3
 
 func _ready() -> void:
 	throw_materials_night.visible = false
@@ -212,6 +215,7 @@ func change_image():
 		no_fire_good.visible = false
 		small_fire_good.visible = true
 		textbox.text = "Fire level: 2"
+		small_fire_sfx.play()
 		await FadeToBlack.fade_to_next_scene(0.7)
 		await get_tree().create_timer(1.0).timeout
 		textbox.text = "Fire level: 3"
@@ -257,6 +261,8 @@ func change_image():
 	elif big_fire_good.visible:
 		on_input_timer = true
 		await FadeToBlack.fade_to_black(0.7)
+		wind_sfx.stop()
+		small_fire_sfx.stop()
 		big_fire_good.visible = false
 		giant_fire.visible = true
 		textbox.text = "FIRE LEVEL: 11"
@@ -267,7 +273,9 @@ func change_image():
 		big_textbox.visible_characters = 11
 		await get_tree().create_timer(2.0).timeout
 		big_textbox.visible_characters = 14
-		await get_tree().create_timer(2.5).timeout
+		await get_tree().create_timer(2.5).timeout 
+		wind_sfx.play()
+		big_fire_sfx.play()
 		tween = create_tween()
 		tween.tween_property($CanvasLayer/Label, "modulate:a", 0.0, 1.5)
 		await FadeToBlack.fade_to_next_scene(1.5)
@@ -292,6 +300,7 @@ func change_image():
 		no_fire_neutral.visible = false
 		small_fire_neutral.visible = true
 		textbox.text = "Fire level: 2"
+		small_fire_sfx.play()
 		await FadeToBlack.fade_to_next_scene(0.7)
 		if Booleans.number_good_items_collected >= 3:
 			await get_tree().create_timer(1.0).timeout

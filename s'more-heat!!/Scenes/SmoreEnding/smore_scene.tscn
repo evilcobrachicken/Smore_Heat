@@ -16,6 +16,9 @@
 [ext_resource type="Texture2D" uid="uid://5hqn8sjopuyt" path="res://Assets/Art/Charcoal.png" id="9_ffp4i"]
 [ext_resource type="Texture2D" uid="uid://bcijpdnmnliro" path="res://Assets/Art/Moldy Cheese.png" id="12_yvbpd"]
 [ext_resource type="Texture2D" uid="uid://b8leyxb6bc2o5" path="res://Assets/Art/Trash.png" id="14_vuvru"]
+[ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="17_aloos"]
+[ext_resource type="AudioStream" uid="uid://r6e1bndh7v5h" path="res://Assets/Ambience/660300__ambient-x__campfire-deer-camp-21-minutes-wind-snow-sleet-part-5-edited.wav" id="18_dnsri"]
+[ext_resource type="AudioStream" uid="uid://b3wqlefjfnoar" path="res://Assets/Ambience/612277__robinhood76__10835-big-fire-loop.wav" id="19_erjsi"]
 
 [node name="smore_scene" type="Control" unique_id=77210185]
 layout_mode = 3
@@ -323,3 +326,13 @@ theme_override_font_sizes/font_size = 200
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=762842459]
+stream = ExtResource("17_aloos")
+autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=334602213]
+stream = ExtResource("18_dnsri")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1695834216]
+stream = ExtResource("19_erjsi")

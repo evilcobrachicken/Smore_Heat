@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://epuy3tmln4hc" path="res://Scenes/PicnicArea/picnic_area.gd" id="1_mwdqo"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_8cjok"]
 [ext_resource type="Texture2D" uid="uid://bcijpdnmnliro" path="res://Assets/Art/Moldy Cheese.png" id="3_8cjok"]
+[ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="4_8dyd6"]
 
 [node name="picnic_area_scene" type="Control" unique_id=1873016955]
 layout_mode = 3
@@ -52,3 +53,7 @@ offset_bottom = 349.0
 texture = ExtResource("3_8cjok")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=584354342]
+stream = ExtResource("4_8dyd6")
+autoplay = true

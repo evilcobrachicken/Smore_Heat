@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_c3tsu"]
 [ext_resource type="Texture2D" uid="uid://dvl7tkp0qlrno" path="res://Assets/Art/Flower.png" id="3_gqsqi"]
 [ext_resource type="Texture2D" uid="uid://dce4o5p2vfsl0" path="res://Assets/Art/Dry Grass.png" id="4_ifvlh"]
+[ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="5_ifvlh"]
 
 [node name="field_scene" type="Control" unique_id=1672500558]
 layout_mode = 3
@@ -65,3 +66,7 @@ offset_bottom = 349.0
 texture = ExtResource("4_ifvlh")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1527814749]
+stream = ExtResource("5_ifvlh")
+autoplay = true
