@@ -19,6 +19,9 @@
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="17_aloos"]
 [ext_resource type="AudioStream" uid="uid://r6e1bndh7v5h" path="res://Assets/Ambience/660300__ambient-x__campfire-deer-camp-21-minutes-wind-snow-sleet-part-5-edited.wav" id="18_dnsri"]
 [ext_resource type="AudioStream" uid="uid://b3wqlefjfnoar" path="res://Assets/Ambience/612277__robinhood76__10835-big-fire-loop.wav" id="19_erjsi"]
+[ext_resource type="AudioStream" uid="uid://rneu7dhr8v4k" path="res://Assets/SFX/255111__rhapsodize__cinematic_boom_rhapsodize-edited.wav" id="20_erjsi"]
+[ext_resource type="AudioStream" uid="uid://bbmwhyalv63b6" path="res://Assets/SFX/177242__deleted_user_3277771__cinematic-impact-edited.wav" id="21_l1sj7"]
+[ext_resource type="AudioStream" uid="uid://8ncgxnt62rbi" path="res://Assets/SFX/850021__yoshicakes77__tada-edited.wav" id="22_qmctu"]
 
 [node name="smore_scene" type="Control" unique_id=77210185]
 layout_mode = 3
@@ -336,3 +339,12 @@ stream = ExtResource("18_dnsri")
 
 [node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1695834216]
 stream = ExtResource("19_erjsi")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="." unique_id=1144958499]
+stream = ExtResource("20_erjsi")
+
+[node name="AudioStreamPlayer5" type="AudioStreamPlayer" parent="." unique_id=40689883]
+stream = ExtResource("21_l1sj7")
+
+[node name="AudioStreamPlayer6" type="AudioStreamPlayer" parent="." unique_id=423572532]
+stream = ExtResource("22_qmctu")

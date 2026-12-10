@@ -8,6 +8,7 @@ var tween_text: Tween
 var tween_image: Tween
 @onready var textbox = $Label
 @onready var barrel = $CanvasLayer/TextureRect
+@onready var barrel_sfx = $AudioStreamPlayer2
 
 var current_line: int = 0
 var dialogue: Array[String] = [
@@ -86,6 +87,7 @@ func show_current_line():
 		is_line_option_selection = false
 	if current_line in [11]:
 		image_loading = true
+		barrel_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(barrel, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)

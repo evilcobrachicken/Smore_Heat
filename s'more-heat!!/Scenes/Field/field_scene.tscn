@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://dvl7tkp0qlrno" path="res://Assets/Art/Flower.png" id="3_gqsqi"]
 [ext_resource type="Texture2D" uid="uid://dce4o5p2vfsl0" path="res://Assets/Art/Dry Grass.png" id="4_ifvlh"]
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="5_ifvlh"]
+[ext_resource type="AudioStream" uid="uid://ci6cnbu70be5v" path="res://Assets/SFX/240784__f4ngy__picking-flower-edited.wav" id="6_h2v07"]
+[ext_resource type="AudioStream" uid="uid://cchf1uakk0uq6" path="res://Assets/SFX/204030__duckduckpony__foliage_rustling_001-edited.wav" id="7_hjpsa"]
 
 [node name="field_scene" type="Control" unique_id=1672500558]
 layout_mode = 3
@@ -70,3 +72,9 @@ metadata/_edit_use_anchors_ = true
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1527814749]
 stream = ExtResource("5_ifvlh")
 autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=188501808]
+stream = ExtResource("6_h2v07")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1627863476]
+stream = ExtResource("7_hjpsa")

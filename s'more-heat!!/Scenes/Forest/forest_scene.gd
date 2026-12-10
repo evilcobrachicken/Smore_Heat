@@ -8,6 +8,9 @@ var tween_image: Tween
 @onready var textbox = $Label
 @onready var branch = $CanvasLayer1/TextureRect
 @onready var leaf = $CanvasLayer2/TextureRect
+@onready var stick_sfx = $AudioStreamPlayer2
+@onready var leaf_sfx = $AudioStreamPlayer3
+@onready var flashlight_sfx = $AudioStreamPlayer4
 
 var current_line: int = 0
 var dialogue: Array[String] = [
@@ -128,6 +131,7 @@ func show_current_line():
 		is_line_option_selection = false
 	if current_line in [8]:
 		image_loading = true
+		stick_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(branch, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)
@@ -135,11 +139,14 @@ func show_current_line():
 		image_loading = false
 	if current_line in [12]:
 		image_loading = true
+		leaf_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(leaf, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)
 		await tween_image.finished
 		image_loading = false
+	if current_line in [14]:
+		flashlight_sfx.play()
 
 func advance_dialogue():
 	if not is_advance_dialogue_enabled:

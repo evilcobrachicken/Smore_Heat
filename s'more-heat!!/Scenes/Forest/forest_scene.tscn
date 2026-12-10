@@ -5,6 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://cpp68ahmwk8pl" path="res://Assets/Art/Stick.png" id="3_wmx5n"]
 [ext_resource type="Texture2D" uid="uid://bbi8bstp8p86w" path="res://Assets/Art/Leaf.png" id="4_soaax"]
 [ext_resource type="AudioStream" uid="uid://01uc4nj6mqhy" path="res://Assets/Ambience/751869__timout789__windyleaves-edited.wav" id="5_soaax"]
+[ext_resource type="AudioStream" uid="uid://donklmnk6oj0f" path="res://Assets/SFX/594176__emmalyons1__crunching-twigs-edited.wav" id="6_nrm3i"]
+[ext_resource type="AudioStream" uid="uid://cchf1uakk0uq6" path="res://Assets/SFX/204030__duckduckpony__foliage_rustling_001-edited.wav" id="7_wl3qv"]
+[ext_resource type="AudioStream" uid="uid://dw6vsw0062xfr" path="res://Assets/SFX/173419__lightyarn__flashlight_off-edited.wav" id="8_wl3qv"]
 
 [node name="forest_scene" type="Control" unique_id=745088853]
 layout_mode = 3
@@ -70,3 +73,12 @@ metadata/_edit_use_anchors_ = true
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1451383864]
 stream = ExtResource("5_soaax")
 autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1752759410]
+stream = ExtResource("6_nrm3i")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=457839557]
+stream = ExtResource("7_wl3qv")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="." unique_id=163978963]
+stream = ExtResource("8_wl3qv")

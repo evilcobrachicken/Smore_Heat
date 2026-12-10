@@ -9,6 +9,9 @@ var tween_image: Tween
 @onready var item_flashlight = $CanvasLayer/TextureRect
 @onready var carton = $CanvasLayer2/TextureRect
 @onready var trash_bag = $CanvasLayer3/TextureRect
+@onready var flashlight_sfx = $AudioStreamPlayer2
+@onready var carton_sfx = $AudioStreamPlayer3
+@onready var trash_sfx = $AudioStreamPlayer4
 
 var current_line: int = 0
 var dialogue: Array[String] = [
@@ -162,6 +165,7 @@ func show_current_line():
 		is_line_option_selection = false
 	if current_line in [13]:
 		image_loading = true
+		flashlight_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(item_flashlight, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)
@@ -169,6 +173,7 @@ func show_current_line():
 		image_loading = false
 	if current_line in [17]:
 		image_loading = true
+		carton_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(carton, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)
@@ -176,6 +181,7 @@ func show_current_line():
 		image_loading = false
 	if current_line in [24]:
 		image_loading = true
+		trash_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(trash_bag, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)

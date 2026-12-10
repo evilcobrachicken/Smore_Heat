@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://h47sxcpkv6dn" path="res://Assets/Art/Game Jam Items key.png" id="3_n2eyh"]
 [ext_resource type="Texture2D" uid="uid://bxlidw72uv50r" path="res://Assets/Art/Game Jam Items mushroom.png" id="4_2yvcc"]
 [ext_resource type="AudioStream" uid="uid://01uc4nj6mqhy" path="res://Assets/Ambience/751869__timout789__windyleaves-edited.wav" id="5_2yvcc"]
+[ext_resource type="AudioStream" uid="uid://cwafurlrkt4gh" path="res://Assets/SFX/390324__lightnessko__keys-jingling-edited.wav" id="6_wdaf5"]
+[ext_resource type="AudioStream" uid="uid://dvrmwli14djck" path="res://Assets/SFX/260614__kwahmah_02__pop-edited.wav" id="7_g6bm3"]
 
 [node name="deep_forest_scene" type="Control" unique_id=296837282]
 layout_mode = 3
@@ -70,3 +72,9 @@ metadata/_edit_use_anchors_ = true
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=924395010]
 stream = ExtResource("5_2yvcc")
 autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1813578161]
+stream = ExtResource("6_wdaf5")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1855307039]
+stream = ExtResource("7_g6bm3")

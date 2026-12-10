@@ -8,6 +8,8 @@ var tween_image: Tween
 @onready var textbox = $Label
 @onready var item_nutmeg = $CanvasLayer/TextureRect
 @onready var sweater = $CanvasLayer2/TextureRect
+@onready var bottle_sfx = $AudioStreamPlayer2
+@onready var sweater_sfx = $AudioStreamPlayer3
 
 var current_line: int = 0
 var dialogue: Array[String] = [
@@ -121,6 +123,7 @@ func show_current_line():
 		is_line_option_selection = false
 	if current_line in [11]:
 		image_loading = true
+		bottle_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(item_nutmeg, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)
@@ -128,6 +131,7 @@ func show_current_line():
 		image_loading = false
 	if current_line in [19]:
 		image_loading = true
+		sweater_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(sweater, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)

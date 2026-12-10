@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_4upv1"]
 [ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="3_sbb7b"]
 [ext_resource type="AudioStream" uid="uid://bisow4wckpahl" path="res://Assets/Ambience/271334__inspectorj__water-dripping-slow-a-edited.wav" id="4_ecx1c"]
+[ext_resource type="AudioStream" uid="uid://dbannmxiaon18" path="res://Assets/SFX/558992__gerent__coins-falling-013-edited.wav" id="5_soqhp"]
 
 [node name="cave_scene" type="Control" unique_id=1690588976]
 layout_mode = 3
@@ -57,3 +58,6 @@ metadata/_edit_use_anchors_ = true
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1773395552]
 stream = ExtResource("4_ecx1c")
 autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1763870704]
+stream = ExtResource("5_soqhp")

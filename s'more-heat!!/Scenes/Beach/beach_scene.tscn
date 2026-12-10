@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://b6yppfsbq7mf6" path="res://Assets/Art/Nutmeg.png" id="3_rfq2t"]
 [ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="4_tj54o"]
 [ext_resource type="AudioStream" uid="uid://cyxgb1iyokh2t" path="res://Assets/Ambience/531015__noted451__ocean-waves-edited.wav" id="5_yc2ra"]
+[ext_resource type="AudioStream" uid="uid://2bjxy3uywpss" path="res://Assets/SFX/416288__fugeni__empty-beer-bottles-clinking-clanking-edited.wav" id="6_ji4ml"]
+[ext_resource type="AudioStream" uid="uid://clc4xxtbnqy6d" path="res://Assets/SFX/188158__yuval__fabric-movement-sweater-edited.wav" id="7_6o3ux"]
 
 [node name="beach_scene" type="Control" unique_id=847455003]
 layout_mode = 3
@@ -70,3 +72,9 @@ metadata/_edit_use_anchors_ = true
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1704580696]
 stream = ExtResource("5_yc2ra")
 autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=624935977]
+stream = ExtResource("6_ji4ml")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1657737245]
+stream = ExtResource("7_6o3ux")

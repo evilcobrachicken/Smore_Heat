@@ -40,6 +40,9 @@ var tween: Tween
 @onready var wind_sfx = $AudioStreamPlayer
 @onready var small_fire_sfx = $AudioStreamPlayer2
 @onready var big_fire_sfx = $AudioStreamPlayer3
+@onready var boom = $AudioStreamPlayer4
+@onready var tension = $AudioStreamPlayer5
+@onready var tada = $AudioStreamPlayer6
 
 func _ready() -> void:
 	throw_materials_night.visible = false
@@ -269,10 +272,13 @@ func change_image():
 		await get_tree().create_timer(1.0).timeout
 		big_textbox.visible_characters = 4
 		big_textbox.text = "FIRE LEVEL: 11"
+		boom.play()
 		await get_tree().create_timer(1.0).timeout
 		big_textbox.visible_characters = 11
+		boom.play()
 		await get_tree().create_timer(2.0).timeout
 		big_textbox.visible_characters = 14
+		boom.play()
 		await get_tree().create_timer(2.5).timeout 
 		wind_sfx.play()
 		big_fire_sfx.play()
@@ -286,12 +292,16 @@ func change_image():
 			textbox.text = "FIRE LEVEL: 11\n\n\n\n\nPress [z] to continue"
 	elif giant_fire.visible:
 		on_input_timer = true
+		wind_sfx.stop()
+		big_fire_sfx.stop()
+		tension.play()
 		await FadetoWhite.fade_to_black(2.0)
 		giant_fire.visible = false
 		goat_smore.visible = true
 		big_textbox.visible = false
 		textbox.text = "Congrats! You have created the GOAT s'more! You have achieved the good ending!"
 		await get_tree().create_timer(1.5).timeout
+		tada.play()
 		await FadetoWhite.fade_to_next_scene(2.0)
 	#neutral ending
 	elif no_fire_neutral.visible:
@@ -394,24 +404,30 @@ func change_image():
 	#secret ending
 	elif dubious_fire.visible:
 		on_input_timer = true
+		wind_sfx.stop()
+		tension.play()
 		await FadetoWhite.fade_to_black(2.0)
 		dubious_fire.visible = false
 		dubious_smore.visible = true
 		textbox.text = "You have created... pizza! With pineapples on it! (Congrats..?) You have achieved the secret ending!"
 		await get_tree().create_timer(1.5).timeout
+		tada.play()
 		await FadetoWhite.fade_to_next_scene(2.0)
 
 func neutral_endings():
 	on_input_timer = true
+	wind_sfx.stop()
+	if not no_fire_neutral.visible:
+		small_fire_sfx.stop()
+	tension.play()
+	await FadetoWhite.fade_to_black(2.0)
 	if Booleans.number_good_items_collected <= 1:
-		await FadetoWhite.fade_to_black(2.0)
 		no_fire_neutral.visible = false
 		sad_smore.visible = true
 		textbox.text = "You created a sad s'more. You have achieved the bad ending."
 		await get_tree().create_timer(1.5).timeout
 		await FadetoWhite.fade_to_next_scene(2.0)
 	elif Booleans.number_dubious_items_collected >= 1:
-		await FadetoWhite.fade_to_black(2.0)
 		no_fire_neutral.visible = false
 		small_fire_neutral.visible = false
 		med_fire_neutral.visible = false
@@ -419,25 +435,26 @@ func neutral_endings():
 		ok_smore.visible = true
 		textbox.text = "You created an okay s'more. You have achieved a neutral ending."
 		await get_tree().create_timer(1.5).timeout
+		tada.play()
 		await FadetoWhite.fade_to_next_scene(2.0)
 	elif Booleans.number_good_items_collected <= 4:
-		await FadetoWhite.fade_to_black(2.0)
 		small_fire_neutral.visible = false
 		ok_smore.visible = true
 		textbox.text = "You created an okay s'more. You have achieved a neutral ending."
 		await get_tree().create_timer(1.5).timeout
+		tada.play()
 		await FadetoWhite.fade_to_next_scene(2.0)
 	elif Booleans.number_good_items_collected <= 7:
-		await FadetoWhite.fade_to_black(2.0)
 		med_fire_neutral.visible = false
 		nice_smore.visible = true
 		textbox.text = "You created a nice s'more! You have achieved a neutral ending."
 		await get_tree().create_timer(1.5).timeout
+		tada.play()
 		await FadetoWhite.fade_to_next_scene(2.0)
 	elif Booleans.number_good_items_collected <= 10:
-		await FadetoWhite.fade_to_black(2.0)
 		big_fire_neutral.visible = false
 		good_smore.visible = true
 		textbox.text = "You created a good s'more! You have achieved a neutral ending."
 		await get_tree().create_timer(1.5).timeout
+		tada.play()
 		await FadetoWhite.fade_to_next_scene(2.0)

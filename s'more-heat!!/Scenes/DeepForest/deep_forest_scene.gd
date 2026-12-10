@@ -8,6 +8,8 @@ var tween_image: Tween
 @onready var textbox = $Label
 @onready var item_key = $CanvasLayer/TextureRect
 @onready var shroom = $CanvasLayer2/TextureRect
+@onready var key_sfx = $AudioStreamPlayer2
+@onready var mushroom_sfx = $AudioStreamPlayer3
 
 var current_line: int = 0
 var dialogue: Array[String] = [
@@ -121,6 +123,7 @@ func show_current_line():
 		is_line_option_selection = false
 	if current_line in [12]:
 		image_loading = true
+		mushroom_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(shroom, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)
@@ -128,6 +131,7 @@ func show_current_line():
 		image_loading = false
 	if current_line in [16]:
 		image_loading = true
+		key_sfx.play()
 		tween_image = create_tween()
 		tween_image.tween_property(item_key, "modulate:a", 1.0, 1.0)
 		TranslucentBackground.fade_in(1.0)

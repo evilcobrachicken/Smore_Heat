@@ -7,6 +7,7 @@ var tween_text: Tween
 var tween_image: Tween
 @onready var textbox = $Label
 @onready var feesh = $CanvasLayer/TextureRect
+@onready var splash = $AudioStreamPlayer2
 
 var current_line: int = 0
 var dialogue: Array[String] = [
@@ -91,6 +92,8 @@ func show_current_line():
 	else:
 		is_advance_dialogue_enabled = true
 		is_line_option_selection = false
+	if current_line in [6]:
+		splash.play()
 	if current_line in [8]:
 		image_loading = true
 		tween_image = create_tween()

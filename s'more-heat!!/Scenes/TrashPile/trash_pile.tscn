@@ -6,6 +6,9 @@
 [ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="4_55kyi"]
 [ext_resource type="Texture2D" uid="uid://b8leyxb6bc2o5" path="res://Assets/Art/Trash.png" id="5_55kyi"]
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="6_icy85"]
+[ext_resource type="AudioStream" uid="uid://dw6vsw0062xfr" path="res://Assets/SFX/173419__lightyarn__flashlight_off-edited.wav" id="7_4t3tq"]
+[ext_resource type="AudioStream" uid="uid://bgc6noetxv7qq" path="res://Assets/SFX/491094__flirtfm__cardboard-box-table-edited.wav" id="8_if2vc"]
+[ext_resource type="AudioStream" uid="uid://b3bajhwg1txoa" path="res://Assets/SFX/378303__13f_panska_koprivikova_klara__trash-bag-edited.wav" id="9_34ey3"]
 
 [node name="trash_pile_scene" type="Control" unique_id=18132005]
 layout_mode = 3
@@ -83,3 +86,12 @@ metadata/_edit_use_anchors_ = true
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1693031334]
 stream = ExtResource("6_icy85")
 autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=235317811]
+stream = ExtResource("7_4t3tq")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=375698029]
+stream = ExtResource("8_if2vc")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="." unique_id=1138413244]
+stream = ExtResource("9_34ey3")

@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_62pxp"]
 [ext_resource type="Texture2D" uid="uid://bhhm8xyrus2g6" path="res://Assets/Art/Ginger.png" id="3_2sfnw"]
 [ext_resource type="AudioStream" uid="uid://d1qh36fjjfwbo" path="res://Assets/Ambience/72197__shall555__sh_shop_door_bell_openclose-edited.wav" id="4_bg1wq"]
+[ext_resource type="AudioStream" uid="uid://2bjxy3uywpss" path="res://Assets/SFX/416288__fugeni__empty-beer-bottles-clinking-clanking-edited.wav" id="5_b1j2a"]
 
 [node name="shop_scene" type="Control" unique_id=739410581]
 layout_mode = 3
@@ -57,3 +58,6 @@ metadata/_edit_use_anchors_ = true
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=853278415]
 stream = ExtResource("4_bg1wq")
 autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=354982463]
+stream = ExtResource("5_b1j2a")
