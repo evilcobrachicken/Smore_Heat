@@ -152,7 +152,7 @@ func advance_dialogue():
 			tween_image = create_tween()
 			tween_image.tween_property(shroom, "modulate:a", 0.0, 1.0)
 			TranslucentBackground.fade_out(1.0)
-			if Booleans.number_dubious_items_collected == 3:
+			if Booleans.number_dubious_items_collected == 3 and Booleans.number_good_items_collected == 0:
 				go_to_line(17)
 			elif Booleans.mushroom and Booleans.key:
 				go_to_line(3)
