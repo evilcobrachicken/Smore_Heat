@@ -22,7 +22,7 @@ Audio from freesound.org
 
 Made in Godot
 
-Art drawn in
+Art drawn in Clip Studio Paint
 
 Audio edited in AudioMass
 
