@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bwyv2ouwt7inr" path="res://Scenes/TrashPile/trash_pile.gd" id="1_infmw"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_bylt8"]
 [ext_resource type="Texture2D" uid="uid://tiwean7y80h4" path="res://Assets/Art/Flashlight.png" id="3_o2gin"]
-[ext_resource type="Texture2D" uid="uid://1g1ns43ta5xw" path="res://Assets/Art/icon.svg" id="4_55kyi"]
+[ext_resource type="Texture2D" uid="uid://70mwvyswwdgc" path="res://Assets/Art/Egg Carton.png" id="4_if2vc"]
 [ext_resource type="Texture2D" uid="uid://b8leyxb6bc2o5" path="res://Assets/Art/Trash.png" id="5_55kyi"]
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="6_icy85"]
 [ext_resource type="AudioStream" uid="uid://dw6vsw0062xfr" path="res://Assets/SFX/173419__lightyarn__flashlight_off-edited.wav" id="7_4t3tq"]
@@ -67,7 +67,7 @@ offset_left = 426.0
 offset_top = 49.0
 offset_right = 726.0
 offset_bottom = 349.0
-texture = ExtResource("4_55kyi")
+texture = ExtResource("4_if2vc")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
 

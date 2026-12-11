@@ -14,6 +14,8 @@
 [ext_resource type="Texture2D" uid="uid://b7fj2e8x8fgm6" path="res://Assets/Art/Cinnamon.png" id="4_jy5j6"]
 [ext_resource type="Texture2D" uid="uid://bbi8bstp8p86w" path="res://Assets/Art/Leaf.png" id="4_yvbpd"]
 [ext_resource type="Texture2D" uid="uid://5hqn8sjopuyt" path="res://Assets/Art/Charcoal.png" id="9_ffp4i"]
+[ext_resource type="Texture2D" uid="uid://70mwvyswwdgc" path="res://Assets/Art/Egg Carton.png" id="11_u4w2a"]
+[ext_resource type="Texture2D" uid="uid://dseo3u5khu2vr" path="res://Assets/Art/Cotton Sweater.png" id="12_hx0hj"]
 [ext_resource type="Texture2D" uid="uid://bcijpdnmnliro" path="res://Assets/Art/Moldy Cheese.png" id="12_yvbpd"]
 [ext_resource type="Texture2D" uid="uid://b8leyxb6bc2o5" path="res://Assets/Art/Trash.png" id="14_vuvru"]
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="17_aloos"]
@@ -220,16 +222,21 @@ expand_mode = 1
 
 [node name="ItemEgg" type="TextureRect" parent="." unique_id=41549943]
 layout_mode = 0
-offset_right = 100.0
-offset_bottom = 100.0
-texture = ExtResource("2_rft4a")
+offset_left = 768.0
+offset_top = 188.0
+offset_right = 868.0
+offset_bottom = 288.0
+rotation = 0.26529005
+texture = ExtResource("11_u4w2a")
 expand_mode = 1
 
 [node name="ItemSweater" type="TextureRect" parent="." unique_id=405839789]
 layout_mode = 0
-offset_right = 100.0
-offset_bottom = 100.0
-texture = ExtResource("2_rft4a")
+offset_left = 298.0
+offset_top = 146.0
+offset_right = 398.0
+offset_bottom = 246.0
+texture = ExtResource("12_hx0hj")
 expand_mode = 1
 
 [node name="ItemOil" type="TextureRect" parent="." unique_id=1092828287]
