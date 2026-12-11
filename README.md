@@ -42,7 +42,7 @@ All audio assets have been trimmed and/or had volume changed in file
 
 [Water, Dripping, Slow, A](https://freesound.org/people/InspectorJ/sounds/271334/) by [InspectorJ](https://freesound.org/people/InspectorJ/) under CC BY 4.0 (adjusted spacing)
 
-[sh_shop_door_bell_openclose]https://freesound.org/people/shall555/sounds/72197/) by [shall555](https://freesound.org/people/shall555/) under CC BY 4.0 (adjusted spacing)
+[sh_shop_door_bell_openclose](https://freesound.org/people/shall555/sounds/72197/) by [shall555](https://freesound.org/people/shall555/) under CC BY 4.0 (adjusted spacing)
 
 [Ocean Waves](https://freesound.org/people/Noted451/sounds/531015/) by [Noted451](https://freesound.org/people/Noted451/) under CC0
 
