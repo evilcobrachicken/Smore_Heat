@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dqitec5iy5pfr"]
 
 [ext_resource type="Script" uid="uid://co4itxyu0agm2" path="res://Scenes/DeepForest/deep_forest_scene.gd" id="1_jndfv"]
+[ext_resource type="Texture2D" uid="uid://dyspk7mwiv520" path="res://Assets/Art/Dark Forest.png" id="2_g6bm3"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_ulvo3"]
 [ext_resource type="Texture2D" uid="uid://h47sxcpkv6dn" path="res://Assets/Art/Game Jam Items key.png" id="3_n2eyh"]
 [ext_resource type="Texture2D" uid="uid://bxlidw72uv50r" path="res://Assets/Art/Game Jam Items mushroom.png" id="4_2yvcc"]
@@ -16,6 +17,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_jndfv")
+
+[node name="Background" type="TextureRect" parent="." unique_id=343535704]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_g6bm3")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=674910622]
 layout_mode = 1

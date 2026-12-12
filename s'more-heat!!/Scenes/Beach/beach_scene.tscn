@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cox0cw15b6far"]
 
 [ext_resource type="Script" uid="uid://mkd0mh1gx0r8" path="res://Scenes/Beach/beach_scene.gd" id="1_o5imn"]
+[ext_resource type="Texture2D" uid="uid://boix7m04gog3g" path="res://Assets/Art/Beach.png" id="2_6o3ux"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_andgi"]
 [ext_resource type="Texture2D" uid="uid://b6yppfsbq7mf6" path="res://Assets/Art/Nutmeg.png" id="3_rfq2t"]
 [ext_resource type="Texture2D" uid="uid://dseo3u5khu2vr" path="res://Assets/Art/Cotton Sweater.png" id="4_ji4ml"]
@@ -16,6 +17,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_o5imn")
+
+[node name="Background" type="TextureRect" parent="." unique_id=383175700]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_6o3ux")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=20197386]
 layout_mode = 1

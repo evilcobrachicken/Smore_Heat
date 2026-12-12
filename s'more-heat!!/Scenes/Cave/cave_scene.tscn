@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b1b462u167jyu" path="res://Scenes/Cave/cave_scene.gd" id="1_ru3ls"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_4upv1"]
+[ext_resource type="Texture2D" uid="uid://c8d7krph17bte" path="res://Assets/Art/Cave.png" id="2_bt866"]
 [ext_resource type="Texture2D" uid="uid://1c7xfdydvuyb" path="res://Assets/Art/Old Coin.png" id="3_soqhp"]
 [ext_resource type="AudioStream" uid="uid://bisow4wckpahl" path="res://Assets/Ambience/271334__inspectorj__water-dripping-slow-a-edited.wav" id="4_ecx1c"]
 [ext_resource type="AudioStream" uid="uid://dbannmxiaon18" path="res://Assets/SFX/558992__gerent__coins-falling-013-edited.wav" id="5_soqhp"]
@@ -14,6 +15,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ru3ls")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1847039039]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_bt866")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=131692973]
 layout_mode = 1

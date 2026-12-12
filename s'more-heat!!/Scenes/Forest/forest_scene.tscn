@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://en4sekekbp1m" path="res://Scenes/Forest/forest_scene.gd" id="1_wlmch"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_464x7"]
+[ext_resource type="Texture2D" uid="uid://f1w0chg1nrwn" path="res://Assets/Art/Forest.png" id="2_ss5l8"]
 [ext_resource type="Texture2D" uid="uid://cpp68ahmwk8pl" path="res://Assets/Art/Stick.png" id="3_wmx5n"]
 [ext_resource type="Texture2D" uid="uid://bbi8bstp8p86w" path="res://Assets/Art/Leaf.png" id="4_soaax"]
 [ext_resource type="AudioStream" uid="uid://01uc4nj6mqhy" path="res://Assets/Ambience/751869__timout789__windyleaves-edited.wav" id="5_soaax"]
@@ -17,6 +18,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_wlmch")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1606921158]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_ss5l8")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1706948482]
 layout_mode = 1

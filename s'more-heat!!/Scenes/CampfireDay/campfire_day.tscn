@@ -2,6 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_7uhd4"]
 [ext_resource type="Script" uid="uid://swraxu3pessi" path="res://Scenes/CampfireDay/campfire_day.gd" id="1_rrqyo"]
+[ext_resource type="Texture2D" uid="uid://bfipsm73hvpu0" path="res://Assets/Art/Campfire (Day).png" id="2_0irsb"]
 [ext_resource type="AudioStream" uid="uid://dhouyuj31mbpp" path="res://Assets/Ambience/414098__felixblume__forest-quiet-atmosphere-with-some-birds-edited.wav" id="3_muxh6"]
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="4_0irsb"]
 
@@ -13,6 +14,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_rrqyo")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2092809794]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_0irsb")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2105839620]
 layout_mode = 1
