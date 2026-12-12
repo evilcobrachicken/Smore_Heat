@@ -18,6 +18,8 @@ Programming by [evilcobrachicken](https://evilcobrachicken.itch.io/)
 
 Art by [honeylettucekale](https://itch.io/profile/honeylettucekale)
 
+[Nanum Pen Script](https://fonts.google.com/specimen/Nanum+Pen+Script) font by [Sandoll Communication](https://fonts.google.com/?query=Sandoll+Communication) under OFL
+
 Audio from freesound.org
 
 Made in Godot
