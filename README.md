@@ -14,9 +14,9 @@ Click [z] to advance dialogue, and use the number keys to select an option when 
 
 <ins>**Credits:**</ins>
 
-Programming by [evilcobrachicken](https://evilcobrachicken.itch.io/)
+Programming by [evilcobrachicken](https://github.com/evilcobrachicken)
 
-Art by [honeylettucekale](https://itch.io/profile/honeylettucekale)
+Art by [honeylettucekale](https://github.com/kaitlinwkchan-debug)
 
 [Nanum Pen Script](https://fonts.google.com/specimen/Nanum+Pen+Script) font by [Sandoll Communication](https://fonts.google.com/?query=Sandoll+Communication) under OFL
 
