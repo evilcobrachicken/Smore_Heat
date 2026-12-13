@@ -298,6 +298,7 @@ func change_image():
 		await FadetoWhite.fade_to_black(2.0)
 		giant_fire.visible = false
 		goat_smore.visible = true
+		throw_materials_day.visible = true
 		big_textbox.visible = false
 		textbox.text = "Congrats! You have created the GOAT s'more! You have achieved the good ending!"
 		await get_tree().create_timer(1.5).timeout
@@ -409,6 +410,7 @@ func change_image():
 		await FadetoWhite.fade_to_black(2.0)
 		dubious_fire.visible = false
 		dubious_smore.visible = true
+		throw_materials_night.visible = true
 		textbox.text = "You have created... pizza! With pineapples on it! (Congrats..?) You have achieved the secret ending!"
 		await get_tree().create_timer(1.5).timeout
 		tada.play()
@@ -421,6 +423,7 @@ func neutral_endings():
 		small_fire_sfx.stop()
 	tension.play()
 	await FadetoWhite.fade_to_black(2.0)
+	throw_materials_night.visible = true
 	if Booleans.number_good_items_collected <= 1:
 		no_fire_neutral.visible = false
 		sad_smore.visible = true

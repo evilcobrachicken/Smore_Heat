@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dbi07gg0snoac"]
 
 [ext_resource type="Script" uid="uid://bwyv2ouwt7inr" path="res://Scenes/TrashPile/trash_pile.gd" id="1_infmw"]
+[ext_resource type="Texture2D" uid="uid://sq2si2i6w1gd" path="res://Assets/Art/Trash Pile (looks beautiful!).png" id="2_34ey3"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_bylt8"]
 [ext_resource type="Texture2D" uid="uid://tiwean7y80h4" path="res://Assets/Art/Flashlight.png" id="3_o2gin"]
 [ext_resource type="Texture2D" uid="uid://70mwvyswwdgc" path="res://Assets/Art/Egg Carton.png" id="4_if2vc"]
@@ -18,6 +19,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_infmw")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1433524493]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_34ey3")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1345320509]
 layout_mode = 1

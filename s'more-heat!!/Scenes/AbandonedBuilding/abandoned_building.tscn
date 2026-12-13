@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bjrxx4hv6q7ck"]
 
 [ext_resource type="Script" uid="uid://dkr5e1qbgjm4g" path="res://Scenes/AbandonedBuilding/abandoned_building.gd" id="1_p12no"]
+[ext_resource type="Texture2D" uid="uid://bqbsqsakt0dd6" path="res://Assets/Art/Abandoned Building.png" id="2_fu3dp"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_r8856"]
 [ext_resource type="Texture2D" uid="uid://cqyxy3lb7v67l" path="res://Assets/Art/Oil Barrel.png" id="3_r8856"]
 [ext_resource type="AudioStream" uid="uid://dhouyuj31mbpp" path="res://Assets/Ambience/414098__felixblume__forest-quiet-atmosphere-with-some-birds-edited.wav" id="4_al6q3"]
@@ -14,6 +15,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_p12no")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1394970212]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_fu3dp")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1185207436]
 layout_mode = 1

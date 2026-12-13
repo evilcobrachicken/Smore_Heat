@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://heot8l32jx0e" path="res://Scenes/Trail/trail_scene.gd" id="1_63lg0"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="1_lqwbm"]
+[ext_resource type="Texture2D" uid="uid://ku7wssjwf8ns" path="res://Assets/Art/Trail.png" id="2_a2hax"]
 [ext_resource type="Texture2D" uid="uid://id6ls1qm65n1" path="res://Assets/Art/Dog Poop.png" id="3_jrrt8"]
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="4_cedi0"]
 [ext_resource type="AudioStream" uid="uid://cu2qfu01los0x" path="res://Assets/SFX/47982__benhillyard__vocal_splat_10-edited.wav" id="5_a64mj"]
@@ -14,6 +15,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_63lg0")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1828643025]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_a2hax")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1294753103]
 layout_mode = 1

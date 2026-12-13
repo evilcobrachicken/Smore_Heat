@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://epuy3tmln4hc" path="res://Scenes/PicnicArea/picnic_area.gd" id="1_mwdqo"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_8cjok"]
+[ext_resource type="Texture2D" uid="uid://cqtwkqobooqcr" path="res://Assets/Art/Picnic.png" id="2_yj7ri"]
 [ext_resource type="Texture2D" uid="uid://bcijpdnmnliro" path="res://Assets/Art/Moldy Cheese.png" id="3_8cjok"]
 [ext_resource type="AudioStream" uid="uid://blitmrthxthgd" path="res://Assets/Ambience/104952__glaneur-de-sons__vent-wind-1-edited.wav" id="4_8dyd6"]
 [ext_resource type="AudioStream" uid="uid://dayv56g48g8xm" path="res://Assets/SFX/396195__plasterbrain__cute-question-mark-edited.wav" id="5_7f8vg"]
@@ -14,6 +15,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_mwdqo")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1021214990]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_yj7ri")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1873228742]
 layout_mode = 1
