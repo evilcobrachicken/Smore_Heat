@@ -14,9 +14,18 @@
 [ext_resource type="Texture2D" uid="uid://lcc17rqphw31" path="res://Assets/Art/Hands Throwing.png" id="3_umf63"]
 [ext_resource type="Texture2D" uid="uid://bxlidw72uv50r" path="res://Assets/Art/Game Jam Items mushroom.png" id="4_3peya"]
 [ext_resource type="Texture2D" uid="uid://b7fj2e8x8fgm6" path="res://Assets/Art/Cinnamon.png" id="4_jy5j6"]
+[ext_resource type="Texture2D" uid="uid://cofm7kaawa152" path="res://Assets/Art/Smoke (Night).png" id="4_ulk6l"]
 [ext_resource type="Texture2D" uid="uid://bbi8bstp8p86w" path="res://Assets/Art/Leaf.png" id="4_yvbpd"]
+[ext_resource type="Texture2D" uid="uid://d3rsuc14mb10m" path="res://Assets/Art/Smol Fire (Night).png" id="5_wt6wn"]
+[ext_resource type="Texture2D" uid="uid://n5mmswo2garx" path="res://Assets/Art/Medium Fire (Night).png" id="6_v676i"]
+[ext_resource type="Texture2D" uid="uid://bo5m8wyhdkxdl" path="res://Assets/Art/Big Fire (Night).png" id="7_qqtue"]
+[ext_resource type="Texture2D" uid="uid://di2iifto5yl5w" path="res://Assets/Art/Smoke (Day).png" id="8_pwma3"]
 [ext_resource type="Texture2D" uid="uid://5hqn8sjopuyt" path="res://Assets/Art/Charcoal.png" id="9_ffp4i"]
+[ext_resource type="Texture2D" uid="uid://ca3cwqyfa02pj" path="res://Assets/Art/Smol Fire (Day).png" id="9_jx1ru"]
+[ext_resource type="Texture2D" uid="uid://b4ex6vw48u3bi" path="res://Assets/Art/Medium Fire (Day).png" id="10_kur37"]
+[ext_resource type="Texture2D" uid="uid://cwj2wvjnt3nxp" path="res://Assets/Art/Big Fire (Day).png" id="11_g85ex"]
 [ext_resource type="Texture2D" uid="uid://70mwvyswwdgc" path="res://Assets/Art/Egg Carton.png" id="11_u4w2a"]
+[ext_resource type="Texture2D" uid="uid://dsitajgtqvv31" path="res://Assets/Art/Huge Fire (Day).png" id="12_amne1"]
 [ext_resource type="Texture2D" uid="uid://dseo3u5khu2vr" path="res://Assets/Art/Cotton Sweater.png" id="12_hx0hj"]
 [ext_resource type="Texture2D" uid="uid://bcijpdnmnliro" path="res://Assets/Art/Moldy Cheese.png" id="12_yvbpd"]
 [ext_resource type="Texture2D" uid="uid://b8leyxb6bc2o5" path="res://Assets/Art/Trash.png" id="14_vuvru"]
@@ -52,55 +61,55 @@ texture = ExtResource("3_umf63")
 layout_mode = 0
 offset_right = 128.0
 offset_bottom = 128.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("4_ulk6l")
 
 [node name="SmallFireN" type="TextureRect" parent="." unique_id=79412813]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("5_wt6wn")
 
 [node name="MediumFireN" type="TextureRect" parent="." unique_id=590758368]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("6_v676i")
 
 [node name="BigFireN" type="TextureRect" parent="." unique_id=689422946]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("7_qqtue")
 
 [node name="NoFireD" type="TextureRect" parent="." unique_id=453917852]
 layout_mode = 0
 offset_right = 128.0
 offset_bottom = 128.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("8_pwma3")
 
 [node name="SmallFireD" type="TextureRect" parent="." unique_id=1350145572]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("9_jx1ru")
 
 [node name="MediumFireD" type="TextureRect" parent="." unique_id=306964247]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("10_kur37")
 
 [node name="BigFireD" type="TextureRect" parent="." unique_id=1172515124]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("11_g85ex")
 
 [node name="GiantFire" type="TextureRect" parent="." unique_id=933680107]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_rft4a")
+texture = ExtResource("12_amne1")
 
 [node name="DubiousFire" type="TextureRect" parent="." unique_id=2020001562]
 layout_mode = 0

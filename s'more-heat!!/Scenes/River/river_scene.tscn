@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c8qbrulq4bfhp" path="res://Scenes/River/river_scene.gd" id="1_bfidq"]
 [ext_resource type="FontFile" uid="uid://bbp4ifl7e2l36" path="res://Assets/Fonts/NanumPenScript-Regular.ttf" id="2_4cj76"]
+[ext_resource type="Texture2D" uid="uid://h6jwk41vxu6w" path="res://Assets/Art/River.png" id="2_qftcb"]
 [ext_resource type="Texture2D" uid="uid://buh1mi0tdbkjf" path="res://Assets/Art/Feesh.png" id="3_4cj76"]
 [ext_resource type="AudioStream" uid="uid://c4ft23phrojd8" path="res://Assets/Ambience/420557__marcmatthewsmusic__river_02.wav" id="4_1ckmp"]
 [ext_resource type="AudioStream" uid="uid://b1yg3inx4dpa0" path="res://Assets/SFX/352105__inspectorj__splash-jumping-e-edited.wav" id="5_y86kt"]
@@ -14,6 +15,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_bfidq")
+
+[node name="Background" type="TextureRect" parent="." unique_id=656162001]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 398.0
+texture = ExtResource("2_qftcb")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=292911047]
 layout_mode = 1
